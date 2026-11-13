@@ -212,6 +212,9 @@ void KCMKScreen::doSave()
     m_stopUpdatesFromBackend = true;
     if (!op->exec()) {
         Q_EMIT errorOnSave(op->errorString());
+        // Not applied: reload to show the real configuration
+        m_stopUpdatesFromBackend = false;
+        m_loadCompressor->start();
         return;
     }
 
@@ -219,6 +222,8 @@ void KCMKScreen::doSave()
     // outputs changed during saving. https://bugs.kde.org/show_bug.cgi?id=466960
     if (!m_configHandler || !m_configHandler->config()) {
         Q_EMIT errorOnSave(i18n("Outputs changed while trying to apply settings"));
+        m_stopUpdatesFromBackend = false;
+        m_loadCompressor->start();
         return;
     }
 
