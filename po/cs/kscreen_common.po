@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 14:28+0000\n"
-"PO-Revision-Date: 2026-08-02 10:37+0200\n"
+"PO-Revision-Date: 2026-11-28 12:31+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -16,22 +16,20 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: osdaction.cpp:34
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Use all screens"
-msgstr "Používat pouze externí obrazovku"
+msgstr "Používat všechny obrazovky"
 
 #: osdaction.cpp:36
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Only use external screen"
 msgid_plural "Only use external screens"
 msgstr[0] "Používat pouze externí obrazovku"
-msgstr[1] "Používat pouze externí obrazovku"
-msgstr[2] "Používat pouze externí obrazovku"
+msgstr[1] "Používat pouze externí obrazovky"
+msgstr[2] "Používat pouze externí obrazovky"
 
 #: osdaction.cpp:38
 #, kde-format

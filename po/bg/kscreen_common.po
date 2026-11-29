@@ -1,13 +1,13 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the kscreen package.
 #
-# SPDX-FileCopyrightText: 2023, 2025 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2023, 2025-2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 14:28+0000\n"
-"PO-Revision-Date: 2025-06-17 00:37+0200\n"
+"PO-Revision-Date: 2026-11-28 10:29+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,21 +15,19 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: osdaction.cpp:34
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Use all screens"
-msgstr "Използване само на външен екран"
+msgstr "Използване на всички екрани"
 
 #: osdaction.cpp:36
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Only use external screen"
 msgid_plural "Only use external screens"
 msgstr[0] "Използване само на външен екран"
-msgstr[1] "Използване само на външен екран"
+msgstr[1] "Използване само на външни екрани"
 
 #: osdaction.cpp:38
 #, kde-format

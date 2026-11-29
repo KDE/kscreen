@@ -1,15 +1,15 @@
 # Translation of kscreen_common.po to Catalan
-# Copyright (C) 2023-2025 This_file_is_part_of_KDE
+# Copyright (C) 2023-2026 This_file_is_part_of_KDE
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# SPDX-FileCopyrightText: 2023, 2025 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2023, 2025-2026 Josep M. Ferrer <txemaq@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 14:28+0000\n"
-"PO-Revision-Date: 2025-06-14 11:09+0200\n"
+"PO-Revision-Date: 2026-11-28 09:00+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -17,21 +17,19 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 22.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: osdaction.cpp:34
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Use all screens"
-msgstr "Utilitza només la pantalla externa"
+msgstr "Utilitza totes les pantalles"
 
 #: osdaction.cpp:36
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Only use external screen"
 msgid_plural "Only use external screens"
 msgstr[0] "Utilitza només la pantalla externa"
-msgstr[1] "Utilitza només la pantalla externa"
+msgstr[1] "Utilitza només les pantalles externes"
 
 #: osdaction.cpp:38
 #, kde-format

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 14:28+0000\n"
-"PO-Revision-Date: 2025-06-30 15:56+0300\n"
+"PO-Revision-Date: 2026-11-28 15:10+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -24,19 +24,17 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 
 #: osdaction.cpp:34
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Use all screens"
-msgstr "Использовать только внешний экран"
+msgstr "Использовать все экраны"
 
 #: osdaction.cpp:36
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Only use external screen"
 msgid_plural "Only use external screens"
-msgstr[0] "Использовать только внешний экран"
-msgstr[1] "Использовать только внешний экран"
-msgstr[2] "Использовать только внешний экран"
+msgstr[0] "Использовать только внешние экраны"
+msgstr[1] "Использовать только внешние экраны"
+msgstr[2] "Использовать только внешние экраны"
 msgstr[3] "Использовать только внешний экран"
 
 #: osdaction.cpp:38
