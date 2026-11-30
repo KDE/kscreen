@@ -39,7 +39,7 @@ private Q_SLOTS:
 private:
     KScreen::ConfigPtr loadConfig(const QByteArray &fileName);
     KScreen::ConfigPtr reloadConfig();
-    QPair<OutputPtr, OutputPtr> findScreens(KScreen::ConfigPtr);
+    std::pair<OutputPtr, OutputPtr> findScreens(KScreen::ConfigPtr);
 
     QTemporaryDir m_temporaryDir;
 };
@@ -70,7 +70,7 @@ KScreen::ConfigPtr TestOsdActions::reloadConfig()
     return op->config();
 }
 
-QPair<OutputPtr, OutputPtr> TestOsdActions::findScreens(ConfigPtr config)
+std::pair<OutputPtr, OutputPtr> TestOsdActions::findScreens(ConfigPtr config)
 {
     const auto outputs = config->outputs();
     auto internalIt = std::find_if(outputs.cbegin(), outputs.cend(), [](const auto &output) {
