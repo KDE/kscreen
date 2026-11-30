@@ -18,7 +18,8 @@ msgstr ""
 "X-Generator: Lokalize 25.08.3\n"
 
 #: osdaction.cpp:27
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Only use external screen"
 msgid "Only use external screen"
 msgstr "Nur externen Bildschirm verwenden"
 
