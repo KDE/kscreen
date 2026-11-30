@@ -81,6 +81,10 @@ ecm_set_disabled_deprecation_versions(QT 6.8.0
     KF 6.32.0
 )
 
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_NO_QPAIR)
+endif()
+
 add_subdirectory(common)
 add_subdirectory(kcm)
 add_subdirectory(osd)
