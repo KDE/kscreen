@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 14:28+0000\n"
-"PO-Revision-Date: 2025-06-14 05:19+0200\n"
+"PO-Revision-Date: 2026-11-29 08:25+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,21 +16,19 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.10\n"
 
 #: osdaction.cpp:34
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Use all screens"
-msgstr "მხოლოდ გარე ეკრანის გამოყენება"
+msgstr "ყველა ეკრანის გამოყენება"
 
 #: osdaction.cpp:36
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Only use external screen"
 msgid_plural "Only use external screens"
-msgstr[0] "მხოლოდ გარე ეკრანის გამოყენება"
-msgstr[1] "მხოლოდ გარე ეკრანის გამოყენება"
+msgstr[0] "მხოლოდ, გარე ეკრანის გამოყენება"
+msgstr[1] "მხოლოდ, გარე ეკრანების გამოყენება"
 
 #: osdaction.cpp:38
 #, kde-format
