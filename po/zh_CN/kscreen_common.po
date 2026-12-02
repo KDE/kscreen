@@ -18,14 +18,12 @@ msgstr ""
 "X-Crowdin-File-ID: 42699\n"
 
 #: osdaction.cpp:34
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Use all screens"
-msgstr "仅使用外接屏幕"
+msgstr "使用全部屏幕"
 
 #: osdaction.cpp:36
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Only use external screen"
 msgid_plural "Only use external screens"
 msgstr[0] "仅使用外接屏幕"
