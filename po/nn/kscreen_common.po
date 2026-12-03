@@ -21,7 +21,8 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 
 #: osdaction.cpp:27
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Only use external screen"
 msgid "Only use external screen"
 msgstr "Bruk berre ekstern skjerm"
 
