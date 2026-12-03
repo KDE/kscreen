@@ -1,13 +1,13 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the kscreen package.
 #
-# SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-25 00:46+0000\n"
-"PO-Revision-Date: 2025-08-22 14:11+0300\n"
+"PO-Revision-Date: 2026-11-30 15:33+0200\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -68,11 +68,7 @@ msgstr ""
 "logotipu tikko kā redzat"
 
 #: Main.qml:390
-#, fuzzy, kde-format
-#| msgid ""
-#| "Configure how bright \"100%\" on the normal brightness slider should be. "
-#| "Make it as bright as you'd ever use it, as long as the HDR image still "
-#| "looks good and the gradients are smooth."
+#, kde-format
 msgid ""
 "Configure how bright “100%” on the normal brightness slider should be. Make "
 "it as bright as you'd ever use it, as long as the HDR image still looks good "
@@ -80,40 +76,38 @@ msgid ""
 "To avoid brightness fluctuations, it's recommended to not exceed the "
 "display's maximum average brightness of %1cd/m²"
 msgstr ""
-"Pielāgojiet, cik gaišs ir „100 %“ gaišums parastajos gaišuma iestatījumos. "
-"Padariet to tik gaišu, cik vēlaties lietot, kamēr vien HDR attēli izskatās "
-"labi un krāsu pārejas ir vienmērīgas."
+"Pielāgojiet, cik gaišs ir „100 %“ gaišums slīdnī parastajos gaišuma "
+"iestatījumos. Padariet to tik gaišu, cik vēlaties lietot, kamēr vien HDR "
+"attēli izskatās labi un krāsu pārejas ir vienmērīgas.\n"
+"Lai novērstu gaišuma fluktuācijas, ieteicams nepārsniegt displeja maksimālo "
+"vidējo gaišumu, kas ir %1 cd/m²"
 
 #: Main.qml:392
-#, fuzzy, kde-format
-#| msgid ""
-#| "Configure how bright \"100%\" on the normal brightness slider should be. "
-#| "Make it as bright as you'd ever use it, as long as the HDR image still "
-#| "looks good and the gradients are smooth."
+#, kde-format
 msgid ""
 "Configure how bright “100%” on the normal brightness slider should be. Make "
 "it as bright as you'd ever use it, as long as the HDR image still looks good "
 "and the gradients are smooth."
 msgstr ""
-"Pielāgojiet, cik gaišs ir „100 %“ gaišums parastajos gaišuma iestatījumos. "
-"Padariet to tik gaišu, cik vēlaties lietot, kamēr vien HDR attēli izskatās "
-"labi un krāsu pārejas ir vienmērīgas."
+"Pielāgojiet, cik gaišs ir „100 %“ gaišums slīdnī parastajos gaišuma "
+"iestatījumos. Padariet to tik gaišu, cik vēlaties lietot, kamēr vien HDR "
+"attēli izskatās labi un krāsu pārejas ir vienmērīgas."
 
 #: Main.qml:439
 #, kde-format
 msgid "Maximum luminance: %1cd/m²"
-msgstr ""
+msgstr "Maksimālais spilgtums: %1 cd/m²"
 
 #: Main.qml:460
 #, kde-format
 msgid "Reference luminance / paper white: %1cd/m²"
-msgstr ""
+msgstr "Atsauces spilgtums / papīra balts: %1 cd/m²"
 
 #: Main.qml:471
 #, kde-format
 msgctxt "@action:checkbox"
 msgid "Assume Windows HDR applications are calibrated for this screen"
-msgstr ""
+msgstr "Pieņemt, ka „Windows“ HDR lietojumprogrammas ir kalibrētas šim ekrānam"
 
 #: Main.qml:483
 #, kde-format
@@ -122,12 +116,10 @@ msgid "Done"
 msgstr "Pabeigts"
 
 #: Main.qml:492
-#, fuzzy, kde-format
-#| msgctxt "@info accessible description of a push button"
-#| msgid "Cancels the calibration process"
+#, kde-format
 msgctxt "@info accessible description of a push button"
 msgid "Finish the calibration process"
-msgstr "Atceļ kalibrācijas procesu"
+msgstr "Pabeigt kalibrācijas procesu"
 
 #: Main.qml:501
 #, kde-format
@@ -136,6 +128,9 @@ msgid ""
 "this system wide configuration conflicts with. If this option is set, their "
 "calibration settings will work as expected on this specific display."
 msgstr ""
+"Daudzas „Windows“ programmas nāk ar saviem kalibrācijas iestatījumiem, kas "
+"konfliktē ar šo sistēmas konfigurāciju. Ja ir ieslēgta šī opcija, to "
+"kalibrācijas iestatījumi darbosies tā, kā tas ir paredzēts šajā displejā."
 
 #, fuzzy
 #~| msgid ""

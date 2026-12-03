@@ -1,14 +1,14 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the kscreen package.
 #
-# SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 11:24+0000\n"
-"PO-Revision-Date: 2025-08-22 14:57+0300\n"
+"PO-Revision-Date: 2026-11-30 15:36+0200\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kcm.cpp:176 kcm.cpp:198
 #, kde-format
@@ -448,6 +448,7 @@ msgstr "Atver logu HDR gaišuma kalibrēšanai"
 msgctxt "@info:tooltip"
 msgid "HDR calibration can only be started if all settings are applied."
 msgstr ""
+"HDR kalibrāciju iespējams sākt tikai pēc visu iestatījumu apstiprināšanas."
 
 #: ui/OutputPanel.qml:339
 #, kde-format
@@ -572,7 +573,7 @@ msgstr "Palielina ekrāna sRGB satura intensitāti."
 #, kde-format
 msgctxt "@label"
 msgid "Adaptive Backlight Modulation:"
-msgstr ""
+msgstr "Adaptīvā displeja izgaismojuma modulācija:"
 
 #: ui/OutputPanel.qml:513
 #, kde-format
@@ -580,6 +581,8 @@ msgctxt "@info:tooltip"
 msgid ""
 "Adaptive backlight modulation reduces power use at the cost of color accuracy"
 msgstr ""
+"Adaptīvā displeja izgaismojuma modulācija samazina elektroenerģijas "
+"patēriņu, bet arī pasliktina krāsu precizitāti"
 
 #: ui/OutputPanel.qml:519
 #, kde-format
@@ -614,7 +617,7 @@ msgstr "%1 %"
 #: ui/OutputPanel.qml:579
 #, kde-format
 msgid "Automatically adapt to environment"
-msgstr ""
+msgstr "Automātiski pielāgot apkārtējai videi"
 
 #: ui/OutputPanel.qml:584
 #, kde-format
@@ -625,6 +628,9 @@ msgid ""
 "adjust the brightness manually, those adjustments will be remembered and "
 "taken into account."
 msgstr ""
+"Automātiski koriģē ekrāna gaišumu, ievērojot apkārtējās vides gaišumu, ko "
+"konstatē ierīces vides gaismas sensors. Ja gaišumu regulējat manuāli, arī "
+"jūsu veiktās korekcijas tiks ņemtas vērā."
 
 #: ui/OutputPanel.qml:590
 #, kde-format
