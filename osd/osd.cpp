@@ -57,11 +57,6 @@ void Osd::showActionSelector()
         connect(rootObject, SIGNAL(clicked(int)), this, SLOT(onOsdActionSelected(int)));
     }
 
-    auto screen = qGuiApp->screenAt(m_output->pos());
-    if (!screen) {
-        screen = qGuiApp->primaryScreen();
-    }
-
     if (m_osdActionSelector->isVisible()) {
         QMetaObject::invokeMethod(m_osdActionSelector->rootObject(), "moveRight");
     }
@@ -71,7 +66,7 @@ void Osd::showActionSelector()
     layerWindow->setLayer(LayerShellQt::Window::LayerOverlay);
     layerWindow->setAnchors({});
     layerWindow->setKeyboardInteractivity(LayerShellQt::Window::KeyboardInteractivityOnDemand);
-    m_osdActionSelector->setScreen(screen);
+    layerWindow->setWantsToBeOnActiveScreen(true);
     m_osdActionSelector->setVisible(true);
 }
 
