@@ -46,6 +46,7 @@ find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
     Svg
     XmlGui
     Crash
+    Service
 )
 find_package(KF6ImageFormats ${KF6_MIN_VERSION} CONFIG)
 set_package_properties(KF6ImageFormats PROPERTIES
@@ -75,7 +76,6 @@ set_package_properties(WaylandProtocols PROPERTIES
 )
 
 ecm_find_qmlmodule(org.kde.kitemmodels REQUIRED)
-ecm_find_qmlmodule(org.kde.plasma.plasma5support REQUIRED)
 
 ecm_set_disabled_deprecation_versions(QT 6.8.0
     KF 6.32.0
