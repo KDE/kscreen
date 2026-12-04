@@ -7,8 +7,14 @@
 
 #include "kscreenapplet.h"
 
+#include <QDBusConnection>
+#include <QDBusMessage>
+#include <QDBusPendingCallWatcher>
+#include <QDBusReply>
 #include <QMetaEnum>
 #include <QQmlEngine> // for qmlRegisterType
+
+#include <KService>
 
 #include <KScreen/Config>
 #include <KScreen/ConfigMonitor>
@@ -19,11 +25,39 @@
 
 #include <algorithm>
 
+using namespace Qt::Literals;
+
 K_PLUGIN_CLASS_WITH_JSON(KScreenApplet, "metadata.json")
+
+QHash<QString, QPair<QString, QString>> InhibitionInfo::s_applicationInfo;
 
 KScreenApplet::KScreenApplet(QObject *parent, const KPluginMetaData &data, const QVariantList &args)
     : Plasma::Applet(parent, data, args)
 {
+    QDBusMessage msg = QDBusMessage::createMethodCall(u"org.kde.Solid.PowerManagement"_s,
+                                                      u"/org/kde/Solid/PowerManagement/PolicyAgent"_s,
+                                                      u"org.kde.Solid.PowerManagement.PolicyAgent"_s,
+                                                      u"ListInhibitions"_s);
+
+    QDBusPendingReply<QList<QStringList>> reply = QDBusConnection::sessionBus().asyncCall(msg);
+    QDBusPendingCallWatcher *watcher = new QDBusPendingCallWatcher(reply);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, reply](QDBusPendingCallWatcher *watcher) {
+        watcher->deleteLater();
+
+        if (!reply.isValid()) {
+            qWarning() << "Failed to query inhibitions:" << reply.error().message();
+            return;
+        }
+
+        updateInhibitions(reply.value());
+    });
+
+    QDBusConnection::sessionBus().connect(u"org.kde.Solid.PowerManagement"_s,
+                                          u"/org/kde/Solid/PowerManagement/PolicyAgent"_s,
+                                          u"org.kde.Solid.PowerManagement.PolicyAgent"_s,
+                                          u"InhibitionsChanged"_s,
+                                          this,
+                                          SLOT(updateInhibitions(const QList<QStringList> &)));
 }
 
 KScreenApplet::~KScreenApplet() = default;
@@ -83,6 +117,69 @@ QVariant KScreenApplet::availableActions()
     }
     // Need to wrap it in a QVariant, otherwise QML doesn't like the return type
     return QVariant::fromValue(ret);
+}
+
+QList<InhibitionInfo> KScreenApplet::inhibitions()
+{
+    return m_inhibitions;
+}
+
+void KScreenApplet::updateInhibitions(const QList<QStringList> &inhibitions)
+{
+    m_inhibitions.clear();
+    m_inhibitions.reserve(inhibitions.size());
+
+    for (const auto &dbusInhibition : inhibitions) {
+        const QString name = dbusInhibition.at(1);
+
+        if (name == u"plasmashell" || name == u"plasmoidviewer") { // ignore our own inhibition
+            continue;
+        }
+
+        InhibitionInfo info(dbusInhibition.at(0), dbusInhibition.at(1));
+        m_inhibitions << info;
+    }
+
+    Q_EMIT inhibitionsChanged();
+}
+
+InhibitionInfo::InhibitionInfo(const QString &reason, const QString &name)
+    : _reason(reason)
+    , _name(name)
+{
+    if (s_applicationInfo.contains(name)) {
+        const auto &info = s_applicationInfo.value(name);
+        _name = info.first;
+        _icon = info.second;
+    } else {
+        KService::Ptr service = KService::serviceByDesktopName(name);
+        if (service) {
+            _name = service->name();
+            _icon = service->icon();
+
+            s_applicationInfo.insert(name, qMakePair(_name, _icon));
+        } else {
+            _icon = name.section(QLatin1Char('/'), -1).toLower();
+            if (!QIcon::hasThemeIcon(_icon)) {
+                _icon.clear();
+            }
+        }
+    }
+}
+
+QString InhibitionInfo::reason() const
+{
+    return _reason;
+}
+
+QString InhibitionInfo::name() const
+{
+    return _name;
+}
+
+QString InhibitionInfo::icon() const
+{
+    return _icon;
 }
 
 #include "kscreenapplet.moc"

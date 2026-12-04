@@ -22,6 +22,31 @@ struct OsdActionForeign : public QObject {
     QML_EXTENDED_NAMESPACE(KScreen::OsdAction)
 };
 
+class InhibitionInfo
+{
+    Q_GADGET
+    QML_VALUE_TYPE(inhibitionInfo)
+
+    Q_PROPERTY(QString reason READ reason)
+    Q_PROPERTY(QString name READ name)
+    Q_PROPERTY(QString icon READ icon)
+
+public:
+    InhibitionInfo() = default;
+    InhibitionInfo(const QString &reason, const QString &name);
+
+    QString reason() const;
+    QString name() const;
+    QString icon() const;
+
+private:
+    QString _reason;
+    QString _name;
+    QString _icon;
+
+    static QHash<QString, QPair<QString, QString>> s_applicationInfo; // <appname, <pretty name, icon>>
+};
+
 class KScreenApplet : public Plasma::Applet
 {
     Q_OBJECT
@@ -31,6 +56,7 @@ class KScreenApplet : public Plasma::Applet
      */
     Q_PROPERTY(int connectedOutputCount READ connectedOutputCount NOTIFY connectedOutputCountChanged FINAL)
     Q_PROPERTY(QVariant availableActions READ availableActions CONSTANT STORED false FINAL)
+    Q_PROPERTY(QList<InhibitionInfo> inhibitions READ inhibitions NOTIFY inhibitionsChanged FINAL)
 
 public:
     explicit KScreenApplet(QObject *parent, const KPluginMetaData &data, const QVariantList &args);
@@ -44,6 +70,12 @@ public:
 
     QVariant availableActions();
 
+    QList<InhibitionInfo> inhibitions();
+    Q_SIGNAL void inhibitionsChanged();
+
+private Q_SLOTS:
+    void updateInhibitions(const QList<QStringList> &inhibitions);
+
 Q_SIGNALS:
     void connectedOutputCountChanged();
 
@@ -52,4 +84,5 @@ private:
 
     KScreen::ConfigPtr m_screenConfiguration;
     int m_connectedOutputCount = 0;
+    QList<InhibitionInfo> m_inhibitions;
 };
