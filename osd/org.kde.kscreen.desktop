@@ -46,6 +46,7 @@ Name[ta]=திரை அமைப்பு
 Name[tr]=Görüntü Yapılandırması
 Name[ug]=كۆرسەتكۈچ سەپلىمىسى
 Name[uk]=Налаштування дисплея
+Name[uz]=Displeyni sozlaş
 Name[zh_CN]=显示器配置
 Name[zh_TW]=顯示器設定
 Icon=preferences-desktop-display
@@ -99,6 +100,7 @@ Name[ta]=திரையை மாற்றியமை
 Name[tr]=Görüntüyü Değiştir
 Name[ug]=كۆرسەتكۈچ ئالماشتۇر
 Name[uk]=Перемикання дисплея
+Name[uz]=Ekranni almaştiriş
 Name[zh_CN]=切换显示器
 Name[zh_TW]=切換顯示器
 Exec=dbus-send --type=method_call --print-reply --dest=org.kde.kscreen.osdService /org/kde/kscreen/osdService org.kde.kscreen.osdService.showActionSelector
