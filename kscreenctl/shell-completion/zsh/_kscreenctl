@@ -38,7 +38,7 @@ _kscreenctl-output() {
 
   case $line[1] in
   get-name) ;;
-  set-scale) _alternative 'scale::(100% 125% 150% 175% 200% 225% 250% 275% 300%)' ;;
+  set-scale) _alternative 'scale::(100% 125% 150% 175% 200% 225% 250% 275% 300% 325% 350% 375% 400%)' ;;
   set-position) _arguments '1:x:_numbers' '2:y:_numbers' ;;
   left-of) _kscreenctl-enabled-outputs ;;
   right-of) _kscreenctl-enabled-outputs ;;

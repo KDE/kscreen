@@ -86,7 +86,7 @@ complete -c kscreenctl -n "__fish_is_nth_token 2 && __fish_seen_subcommand_from 
 complete -c kscreenctl -n "__fish_is_nth_token 2 && __fish_seen_subcommand_from (__fish_kde_outputs)" -l json -d "Show output information as JSON"
 
 complete -c kscreenctl -n "__fish_seen_subcommand_from add-custom-mode" -l reduced-blanking -d "Add a custom mode with reduced blanking"
-complete -c kscreenctl -n "__fish_seen_subcommand_from set-scale" -a "100% 125% 150% 175% 200% 225% 250% 275% 300%"
+complete -c kscreenctl -n "__fish_seen_subcommand_from set-scale" -a "100% 125% 150% 175% 200% 225% 250% 275% 300% 325% 350% 375% 400%"
 complete -c kscreenctl -n "__fish_seen_subcommand_from set-enabled" -a "on off"
 complete -c kscreenctl -n "__fish_seen_subcommand_from left-of" -a "(__fish_kde_enabled_outputs)"
 complete -c kscreenctl -n "__fish_seen_subcommand_from right-of" -a "(__fish_kde_enabled_outputs)"
