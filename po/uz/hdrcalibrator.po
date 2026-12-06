@@ -1,0 +1,134 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: hdrcalibrator\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-25 00:46+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: hdrcalibrator.cpp:136 Main.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "HDR Calibration"
+msgstr "HDR kalibrlaş"
+
+#: Main.qml:188 Main.qml:366
+#, kde-format
+msgctxt "@action:button"
+msgid "Next"
+msgstr "Keyingi"
+
+#: Main.qml:195 Main.qml:372
+#, kde-format
+msgctxt "@info accessible description of a push button"
+msgid "Switches to the next page"
+msgstr "Keyingi sahifaga ötadi"
+
+#: Main.qml:199 Main.qml:376 Main.qml:476
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: Main.qml:202 Main.qml:379 Main.qml:479
+#, kde-format
+msgctxt "@info accessible description of a push button"
+msgid "Cancels the calibration process"
+msgstr "Kalibrlaş jarayonini bekor qiladi"
+
+#: Main.qml:211
+#, kde-format
+msgid ""
+"To determine the maximum brightness of the screen, adjust the slider until "
+"the logo is barely visible"
+msgstr ""
+"Ekranning maksimal yorqinligini aniqlaş uçun logotip arang köringunça "
+"slayderni sozlang"
+
+#: Main.qml:390
+#, kde-format
+msgid ""
+"Configure how bright “100%” on the normal brightness slider should be. Make "
+"it as bright as you'd ever use it, as long as the HDR image still looks good "
+"and the gradients are smooth.\n"
+"To avoid brightness fluctuations, it's recommended to not exceed the "
+"display's maximum average brightness of %1cd/m²"
+msgstr ""
+"Oddiy yorqinlik slayderida “100%” qançalik yorqin bölişi kerakligini "
+"sozlang. HDR tasviri yaxşi körinib, gradientlar silliq bölsa, uni "
+"xohlaganingizça yorqin qiling.\n"
+"Yorqinlik tebranişlarini oldini oliş uçun displeyning maksimal örtaça "
+"yorqinligi %1cd/m² dan oşmaslik tavsiya etiladi"
+
+#: Main.qml:392
+#, kde-format
+msgid ""
+"Configure how bright “100%” on the normal brightness slider should be. Make "
+"it as bright as you'd ever use it, as long as the HDR image still looks good "
+"and the gradients are smooth."
+msgstr ""
+"Oddiy yorqinlik slayderida “100%” qançalik yorqin bölişi kerakligini "
+"sozlang. HDR tasviri yaxşi körinib, gradientlar silliq bölsa, uni "
+"xohlaganingizça yorqin qiling."
+
+#: Main.qml:439
+#, kde-format
+msgid "Maximum luminance: %1cd/m²"
+msgstr "Maksimal yorqinlik: %1cd/m²"
+
+#: Main.qml:460
+#, kde-format
+msgid "Reference luminance / paper white: %1cd/m²"
+msgstr "Maʼlumot yorqinligi / qoğoz oqi: %1cd/m²"
+
+#: Main.qml:471
+#, kde-format
+msgctxt "@action:checkbox"
+msgid "Assume Windows HDR applications are calibrated for this screen"
+msgstr "Windows HDR ilovalari uşbu ekran uçun kalibrlangan deb hisoblansin"
+
+#: Main.qml:483
+#, kde-format
+msgctxt "@action:button"
+msgid "Done"
+msgstr "Tayyor"
+
+#: Main.qml:492
+#, kde-format
+msgctxt "@info accessible description of a push button"
+msgid "Finish the calibration process"
+msgstr "Kalibrlaş jarayonini yakunlaş"
+
+#: Main.qml:501
+#, kde-format
+msgid ""
+"Many Windows applications come with their own calibration settings, which "
+"this system wide configuration conflicts with. If this option is set, their "
+"calibration settings will work as expected on this specific display."
+msgstr ""
+"Köpgina Windows ilovalari özlarining kalibrlaş sozlamalari bilan birga "
+"keladi, bu esa uşbu tizim miqyosidagi konfiguratsiyaga zid keladi. Agar uşbu "
+"parametr örnatilgan bölsa, ularning kalibrlaş sozlamalari uşbu maxsus "
+"displeyda kutilganidek işlaydi."

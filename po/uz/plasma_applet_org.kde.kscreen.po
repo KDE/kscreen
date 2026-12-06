@@ -1,0 +1,78 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.kscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-04 00:46+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: main.qml:26
+#, kde-format
+msgid "Presentation mode is enabled"
+msgstr "Taqdimot rejimi yoqilgan"
+
+#: main.qml:66
+#, kde-format
+msgid "Configure Display Settings…"
+msgstr "Displey sozlamalarini sozlaş…"
+
+#: PresentationModeItem.qml:29
+#, kde-format
+msgid "Enable Presentation Mode"
+msgstr "Taqdimot rejimini yoqiş"
+
+#: PresentationModeItem.qml:39
+#, kde-format
+msgid "User enabled presentation mode"
+msgstr "Foydalanuvçi taqdimot rejimini yoqdi"
+
+#: PresentationModeItem.qml:60
+#, kde-format
+msgid ""
+"This will prevent your screen and computer from turning off automatically."
+msgstr "Bu ekranning va kompyuterning avtomatik öçişini oldini oladi."
+
+#: PresentationModeItem.qml:74
+#, kde-format
+msgctxt "Some Application and n others enforce presentation mode"
+msgid "%2 and %1 other application are enforcing presentation mode."
+msgid_plural "%2 and %1 other applications are enforcing presentation mode."
+msgstr[0] "%2 va yana %1 ta ilova taqdimot rejimini majburiy uşlab turibdi."
+msgstr[1] "%2 va yana %1 ta ilova taqdimot rejimini majburiy uşlab turibdi."
+
+#: PresentationModeItem.qml:80
+#, kde-format
+msgctxt "Some Application enforce presentation mode"
+msgid "%1 is enforcing presentation mode."
+msgstr "%1 taqdimot rejimini majburan yoqmoqda."
+
+#: PresentationModeItem.qml:83
+#, kde-format
+msgctxt ""
+"Some Application enforce presentation mode: Reason provided by the app"
+msgid "%1 is enforcing presentation mode: %2"
+msgstr "%1 taqdimot rejimini majburan yoqmoqda: %2"
+
+#: ScreenLayoutSelection.qml:50
+#, kde-format
+msgid "Screen Layout"
+msgstr "Ekran tartibi"
+
+#: ScreenLayoutSelection.qml:103
+#, kde-format
+msgid ""
+"You can only apply a different screen layout when there is more than one "
+"display device plugged in."
+msgstr ""
+"Boşqa ekran tartibini faqat bittadan ortiq displey qurilmasi ulangan "
+"bölsagina qöllaşingiz mumkin."

@@ -1,0 +1,59 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kscreen_common\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-27 14:28+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: osdaction.cpp:34
+#, kde-format
+msgid "Use all screens"
+msgstr "Barça ekranlardan foydalaniş"
+
+#: osdaction.cpp:36
+#, kde-format
+msgid "Only use external screen"
+msgid_plural "Only use external screens"
+msgstr[0] "Faqat taşqi ekrandan foydalaniş"
+msgstr[1] "Faqat taşqi ekrandan foydalaniş"
+
+#: osdaction.cpp:38
+#, kde-format
+msgid "Only use built-in screen"
+msgstr "Faqat örnatilgan ekrandan foydalaniş"
+
+#: osdaction.cpp:39
+#, kde-format
+msgid "Mirror screens"
+msgstr "Ekranlarni aks ettiriş"
+
+#: osdaction.cpp:40
+#, kde-format
+msgid "Extend to left of built-in screen"
+msgstr "Örnatilgan ekranning çap tomoniga kengaytiriş"
+
+#: osdaction.cpp:41
+#, kde-format
+msgid "Extend to right of built-in screen"
+msgstr "Örnatilgan ekranning öng tomoniga kengaytiriş"
+
+#: osdaction.cpp:42
+#, kde-format
+msgid "Leave unchanged"
+msgstr "Özgarişsiz qoldiriş"
+
+#: utils.cpp:22
+#, kde-format
+msgid "Built-in Screen"
+msgstr "Örnatilgan ekran"

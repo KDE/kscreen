@@ -1,0 +1,715 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_kscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-26 11:24+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kcm.cpp:176 kcm.cpp:198
+#, kde-format
+msgid "Implementation error"
+msgstr "Amalga oşiriş xatosi"
+
+#: kcm.cpp:221
+#, kde-format
+msgid "Outputs changed while trying to apply settings"
+msgstr "Sozlamalarni qöllaşga urinayotganda çiqişlar özgardi"
+
+#: output_model.cpp:103
+#, kde-format
+msgid "%1 Hz"
+msgstr "%1 Gs"
+
+#: output_model.cpp:796
+#, kde-format
+msgctxt "Width x height"
+msgid "%1 × %2"
+msgstr "%1 × %2"
+
+#: output_model.cpp:815
+#, kde-format
+msgctxt "Width x height (aspect ratio)"
+msgid "%1 × %2 (%3:%4)"
+msgstr "%1 × %2 (%3:%4)"
+
+#: output_model.cpp:909 output_model.cpp:926
+#, kde-format
+msgid "Replicated by other output"
+msgstr "Boşqa çiqiş tomonidan nusxalandi"
+
+#: output_model.cpp:913 output_model.cpp:931
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#: ui/ColorProfileSelector.qml:28
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Color profile:"
+msgstr "Rang profili:"
+
+#: ui/ColorProfileSelector.qml:37
+#, kde-format
+msgctxt "@item:inlistbox color profile"
+msgid "None"
+msgstr "Yöq"
+
+#: ui/ColorProfileSelector.qml:42
+#, kde-format
+msgctxt "@item:inlistbox color profile"
+msgid "ICC profile"
+msgstr "ICC profili"
+
+#: ui/ColorProfileSelector.qml:47
+#, kde-format
+msgctxt "@item:inlistbox color profile"
+msgid "Built-in"
+msgstr "Örnatilgan"
+
+#: ui/ColorProfileSelector.qml:68
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Use the color profile built into the screen itself, if present. Note that "
+"built-in color profiles are sometimes wrong, and often inaccurate. For "
+"optimal color fidelity, calibration using a colorimeter is recommended."
+msgstr ""
+"Mavjud bölsa, ekranning öziga örnatilgan rang profilidan foydalaning. "
+"Eʼtibor bering, örnatilgan rang profillari baʼzan notöğri va köpinça noaniq "
+"böladi. Rangning optimal aniqligi uçun kolorimetr yordamida kalibrlaş "
+"tavsiya etiladi."
+
+#: ui/IccSelector.qml:33
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter ICC profile path…"
+msgstr "ICC profili yölini kiriting…"
+
+#: ui/IccSelector.qml:48
+#, kde-format
+msgctxt "@action:button"
+msgid "Select ICC profile…"
+msgstr "ICC profilini tanlang…"
+
+#: ui/IccSelector.qml:58
+#, kde-format
+msgid "Opens a file picker for the ICC profile"
+msgstr "ICC profili uçun fayl tanlagiçni oçadi"
+
+#: ui/IccSelector.qml:67
+#, kde-format
+msgctxt "@title:window"
+msgid "Select ICC Profile"
+msgstr "ICC profilini tanlang"
+
+#: ui/main.qml:50
+#, kde-format
+msgctxt ""
+"@action:button Briefly show the display name in a popup label on each screen"
+msgid "Identify Screens"
+msgstr "Ekranlarni aniqlaş"
+
+#: ui/main.qml:63
+#, kde-format
+msgid "Keep display configuration?"
+msgstr "Ekran sozlamalari saqlansinmi?"
+
+#: ui/main.qml:73
+#, kde-format
+msgid "Will revert to previous configuration in %1 second."
+msgid_plural "Will revert to previous configuration in %1 seconds."
+msgstr[0] "%1 soniyadan söng avvalgi moslamaga qaytariladi."
+msgstr[1] "%1 soniyadan söng avvalgi moslamaga qaytariladi."
+
+#: ui/main.qml:90
+#, kde-format
+msgid "&Keep"
+msgstr "&Saqlaş"
+
+#: ui/main.qml:103
+#, kde-format
+msgid "&Revert"
+msgstr "&Qaytariş"
+
+#: ui/main.qml:122
+#, kde-format
+msgctxt "@info"
+msgid "All displays are disabled. Enable at least one."
+msgstr "Barça ekranlar öçirilgan. Kamida bittasini yoqing."
+
+#: ui/main.qml:124
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Gaps between displays are not supported. Make sure all displays are touching."
+msgstr ""
+"Ekranlar orasidagi böşliqlar qöllab-quvvatlanmaydi. Barça ekranlar bir-"
+"biriga tegib turganiga işonç hosil qiling."
+
+#: ui/main.qml:129
+#, kde-format
+msgctxt "The argument contains the reason for the failure"
+msgid "Couldn’t apply display configuration: %1"
+msgstr "Ekran sozlamalarini qöllab bölmadi: %1"
+
+#: ui/main.qml:135
+#, kde-format
+msgid "A new output has been added. Settings have been reloaded."
+msgstr "Yangi çiqiş qöşildi. Sozlamalar qayta yuklandi."
+
+#: ui/main.qml:137
+#, kde-format
+msgid "An output has been removed. Settings have been reloaded."
+msgstr "Çiqiş olib taşlandi. Sozlamalar qayta yuklandi."
+
+#: ui/main.qml:195
+#, kde-format
+msgid "No KScreen backend found. Please check your KScreen installation."
+msgstr ""
+"Heç qanday KScreen bekendi topilmadi. Iltimos, KScreen örnatilişini "
+"tekşiring."
+
+#: ui/main.qml:204
+#, kde-format
+msgid "Outputs could not be saved due to error."
+msgstr "Xato tufayli çiqişlarni saqlab bölmadi."
+
+#: ui/main.qml:221
+#, kde-format
+msgid "Display configuration reverted."
+msgstr "Ekran sozlamalari qaytarildi."
+
+#: ui/main.qml:235
+#, kde-format
+msgctxt "@title:window"
+msgid "Change Priorities"
+msgstr "Ustuvorliklarni özgartiriş"
+
+#: ui/main.qml:274 ui/main.qml:342
+#, kde-format
+msgid "Raise priority"
+msgstr "Ustuvorlikni oşiriş"
+
+#: ui/main.qml:283 ui/main.qml:353
+#, kde-format
+msgid "Lower priority"
+msgstr "Ustuvorlikni pasaytiriş"
+
+#: ui/main.qml:336 ui/OutputPanel.qml:54
+#, kde-format
+msgid "Primary"
+msgstr "Asosiy"
+
+#: ui/main.qml:483
+#, kde-format
+msgctxt "@action:button Shrink the height of a view"
+msgid "Collapse"
+msgstr "Yiğiş"
+
+#: ui/main.qml:484
+#, kde-format
+msgctxt "@action:button Edit the arrangement of display outputs"
+msgid "Edit Arrangement"
+msgstr "Joylaşuvni tahrirlaş"
+
+#: ui/Orientation.qml:14
+#, kde-format
+msgid "Orientation:"
+msgstr "Yönaliş:"
+
+#: ui/Orientation.qml:27 ui/OutputPanel.qml:190 ui/OutputPanel.qml:231
+#, kde-format
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: ui/Orientation.qml:42
+#, kde-format
+msgid "Only when in tablet mode"
+msgstr "Faqat planşet rejimida"
+
+#: ui/Orientation.qml:58
+#, kde-format
+msgid "Manual"
+msgstr "Qölda"
+
+#: ui/Output.qml:21
+#, kde-format
+msgctxt "Width, height, scale; separated with no-break space"
+msgid "(%1 × %2, %3%)"
+msgstr "(%1 × %2, %3%)"
+
+#: ui/Output.qml:23
+#, kde-format
+msgctxt "Width, height; separated with no-break space"
+msgid "(%1 × %2)"
+msgstr "(%1 × %2)"
+
+#: ui/Output.qml:236
+#, kde-format
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: ui/Output.qml:262
+#, kde-format
+msgid "Replicas"
+msgstr "Nusxalar"
+
+#: ui/OutputPanel.qml:32
+#, kde-format
+msgctxt "@label for a checkbox that says 'Enabled'"
+msgid "Device:"
+msgstr "Qurilma:"
+
+#: ui/OutputPanel.qml:35
+#, kde-format
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: ui/OutputPanel.qml:47
+#, kde-format
+msgid "Change Screen Priorities…"
+msgstr "Ekran ustuvorliklarini özgartiriş…"
+
+#: ui/OutputPanel.qml:60
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"This determines which screen your main desktop appears on, along with any "
+"Plasma Panels in it. Some older games also use this setting to decide which "
+"screen to appear on.<nl/><nl/>It has no effect on what screen notifications "
+"or other windows appear on."
+msgstr ""
+"Bu asosiy iş stoli va undagi har qanday Plasma panellari qaysi ekranda "
+"körinişini belgilaydi. Baʼzi eski öyinlar ham qaysi ekranda körinişini "
+"aniqlaş uçun uşbu sozlamadan foydalanadi.<nl/><nl/>Bu bildirişnomalar yoki "
+"boşqa oynalar qaysi ekranda körinişiga taʼsir qilmaydi."
+
+#: ui/OutputPanel.qml:66
+#, kde-format
+msgid "Resolution:"
+msgstr "Ruxsat (aniqlik):"
+
+#: ui/OutputPanel.qml:91
+#, kde-format
+msgctxt "@info"
+msgid "“%1” is the only resolution supported by this display."
+msgstr "“%1” uşbu ekran tomonidan qöllab-quvvatlanadigan yagona ruxsatdir."
+
+#: ui/OutputPanel.qml:96
+#, kde-format
+msgid "Scale:"
+msgstr "Masştab:"
+
+#: ui/OutputPanel.qml:108
+#, kde-format
+msgctxt "@info accessible description of slider value"
+msgid "in percent of regular scale"
+msgstr "oddiy masştab foizida"
+
+#: ui/OutputPanel.qml:139
+#, kde-format
+msgctxt "Global scale factor expressed in percentage form"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/OutputPanel.qml:154
+#, kde-format
+msgid "Refresh rate:"
+msgstr "Yangilaniş çastotasi:"
+
+#: ui/OutputPanel.qml:178
+#, kde-format
+msgctxt "@info"
+msgid "“%1” is the only refresh rate supported by this display."
+msgstr ""
+"“%1” uşbu ekran tomonidan qöllab-quvvatlanadigan yagona yangilaniş "
+"çastotasidir."
+
+#: ui/OutputPanel.qml:179
+#, kde-format
+msgctxt "@info"
+msgid ""
+"“%1” is the only refresh rate supported by this display at the current "
+"resolution."
+msgstr ""
+"“%1” joriy ruxsatda uşbu ekran tomonidan qöllab-quvvatlanadigan yagona "
+"yangilaniş çastotasidir."
+
+#: ui/OutputPanel.qml:184
+#, kde-format
+msgid "Adaptive sync:"
+msgstr "Moslaşuvçan sinxronizatsiya:"
+
+#: ui/OutputPanel.qml:189
+#, kde-format
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: ui/OutputPanel.qml:191
+#, kde-format
+msgid "Always"
+msgstr "Har doim"
+
+#: ui/OutputPanel.qml:202
+#, kde-format
+msgid "Overscan:"
+msgstr "Overskan:"
+
+#: ui/OutputPanel.qml:214
+#, kde-format
+msgctxt "Overscan expressed in percentage form"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/OutputPanel.qml:220
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Determines how much padding is put around the image sent to the display to "
+"compensate for part of the content being cut off around the edges.<nl/><nl/"
+">This is sometimes needed when using a TV as a screen."
+msgstr ""
+"Çekkalardagi kontent kesilib ketişining örnini qoplaş uçun ekranga "
+"yuboriladigan rasm atrofiga qança boş joy qoyilişini belgilaydi.<nl/><nl/>Bu "
+"baʼzan televizordan ekran sifatida foydalanganda kerak böladi."
+
+#: ui/OutputPanel.qml:225
+#, kde-format
+msgid "RGB range:"
+msgstr "RGB oraliği:"
+
+#: ui/OutputPanel.qml:232
+#, kde-format
+msgid "Full"
+msgstr "Töliq"
+
+#: ui/OutputPanel.qml:233
+#, kde-format
+msgid "Limited"
+msgstr "Çeklangan"
+
+#: ui/OutputPanel.qml:243
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Determines whether the range of possible color values needs to be limited "
+"for the display. This should only be changed if the colors on the screen "
+"look washed out."
+msgstr ""
+"Ekran uçun mumkin bölgan rang qiymatlari oraliğini çeklaş kerakmi yoki "
+"yöqligini belgilaydi. Bu faqat ekrandagi ranglar xira köringandagina "
+"özgartirilişi kerak."
+
+#: ui/OutputPanel.qml:296
+#, kde-format
+msgctxt "@label"
+msgid "High Dynamic Range:"
+msgstr "Yuqori dinamik diapazon (HDR):"
+
+#: ui/OutputPanel.qml:302
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable &HDR"
+msgstr "&HDR-ni yoqiş"
+
+#: ui/OutputPanel.qml:308
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"HDR allows compatible applications to show brighter and more vivid colors."
+msgstr ""
+"HDR mos keluvçi ilovalarga yanada yorqinroq va jonliroq ranglarni körsatiş "
+"imkonini beradi."
+
+#: ui/OutputPanel.qml:316
+#, kde-format
+msgctxt "@action:button"
+msgid "Calibrate HDR Brightness…"
+msgstr "HDR yorqinligini kalibrlaş…"
+
+#: ui/OutputPanel.qml:329
+#, kde-format
+msgid "Opens a window to calibrate HDR brightness"
+msgstr "HDR yorqinligini kalibrlaş oynasini oçadi"
+
+#: ui/OutputPanel.qml:334
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "HDR calibration can only be started if all settings are applied."
+msgstr ""
+"HDR kalibrlaşni faqat barça sozlamalar qöllanilgandagina boşlaş mumkin."
+
+#: ui/OutputPanel.qml:339
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Color accuracy:"
+msgstr "Rang aniqligi:"
+
+#: ui/OutputPanel.qml:347
+#, kde-format
+msgctxt "@item:inlistbox tradeoff between efficiency and color accuracy"
+msgid "Prefer efficiency"
+msgstr "Samaradorlikni afzal köriş"
+
+#: ui/OutputPanel.qml:348
+#, kde-format
+msgctxt "@item:inlistbox tradeoff between efficiency and color accuracy"
+msgid "Prefer color accuracy"
+msgstr "Rang aniqligini afzal köriş"
+
+#: ui/OutputPanel.qml:360
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Preferring color accuracy limits potentially inaccurate offloading of color "
+"operations to the display driver and increases the maximum color resolution."
+"<nl/><nl/>Note that this setting can have a large impact on performance."
+msgstr ""
+"Rang aniqligini afzal köriş rang amallarini ekran drayveriga noaniq yuklaşni "
+"çeklaydi va maksimal rang aniqligini oşiradi.<nl/><nl/>Eʼtibor bering, bu "
+"sozlama unumdorlikka katta taʼsir körsatişi mumkin."
+
+#: ui/OutputPanel.qml:366
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Preferring efficiency simplifies the ICC profile to matrix+shaper, improving "
+"performance at the cost of color accuracy.<nl/><nl/>Note that changing this "
+"setting can have a large impact on performance."
+msgstr ""
+"Samaradorlikni afzal köriş ICC profilini matritsa+şakllantiruvçiga "
+"soddalaştiradi va rang aniqligi hisobiga unumdorlikni yaxşilaydi.<nl/><nl/"
+">Eʼtibor bering, bu sozlamani özgartiriş unumdorlikka katta taʼsir körsatişi "
+"mumkin."
+
+#: ui/OutputPanel.qml:373
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Limit color resolution to:"
+msgstr "Rang aniqligini çeklaş:"
+
+#: ui/OutputPanel.qml:393
+#, kde-format
+msgctxt "@item:inlistbox color resolution"
+msgid "Automatic  (%1 bits per color)"
+msgstr "Avtomatik (%1 bit har bir rang uçun)"
+
+#: ui/OutputPanel.qml:395 ui/OutputPanel.qml:408
+#, kde-format
+msgctxt "@item:inlistbox color resolution"
+msgid "%1 bits per color"
+msgstr "%1 bit har bir rang uçun"
+
+#: ui/OutputPanel.qml:406
+#, kde-format
+msgctxt "@item:inlistbox color resolution"
+msgid "Automatic (%1 bits per color)"
+msgstr "Avtomatik (%1 bit har bir rang uçun)"
+
+#: ui/OutputPanel.qml:419
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Limits the color resolution of the image that is sent to the display. This "
+"does not affect screenshots or recordings.<nl/><nl/>Because the display is "
+"currently connected through a dock, automatic color resolution has been "
+"temporarily reduced to 8 bits to avoid common dock issues.<nl/><nl/>Due to "
+"graphics driver limitations, the actually used resolution cannot be known."
+msgstr ""
+"Ekranga yuboriladigan rasmning rang aniqligini çeklaydi. Bu skrinşotlar yoki "
+"yozuvlarga taʼsir qilmaydi.<nl/><nl/>Ekran hozirda dok-stansiya orqali "
+"ulanganligi sababli, umumiy dok muammolarini oldini oliş uçun avtomatik rang "
+"aniqligi vaqtinça 8 bitga kamaytirildi.<nl/><nl/>Grafik drayver çeklovlari "
+"tufayli amalda qöllanilgan ruxsatni bilib bölmaydi."
+
+#: ui/OutputPanel.qml:423
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Limits the color resolution of the image that is sent to the display. This "
+"does not affect screenshots or recordings.<nl/><nl/>Limiting color "
+"resolution can be useful to work around display or graphics driver issues."
+"<nl/><nl/>Due to graphics driver limitations, the actually used resolution "
+"cannot be known."
+msgstr ""
+"Ekranga yuboriladigan rasmning rang aniqligini çeklaydi. Bu skrinşotlar yoki "
+"yozuvlarga taʼsir qilmaydi.<nl/><nl/>Rang aniqligini çeklaş ekran yoki "
+"grafik drayveri muammolarini aylanib ötiş uçun foydali bölişi mumkin.<nl/"
+"><nl/>Grafik drayver çeklovlari tufayli amalda qöllanilgan ruxsatni bilib "
+"bölmaydi."
+
+#: ui/OutputPanel.qml:432
+#, kde-format
+msgctxt "@label"
+msgid "sRGB color intensity:"
+msgstr "sRGB rang intensivligi:"
+
+#: ui/OutputPanel.qml:469
+#, kde-format
+msgctxt "Color intensity factor expressed in percentage form"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/OutputPanel.qml:478
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Increases the intensity of sRGB content on the screen."
+msgstr "Ekrandagi sRGB kontentining intensivligini oşiradi."
+
+#: ui/OutputPanel.qml:483
+#, kde-format
+msgctxt "@label"
+msgid "Adaptive Backlight Modulation:"
+msgstr "Moslaşuvçan orqa yoritiş modulyatsiyasi:"
+
+#: ui/OutputPanel.qml:513
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Adaptive backlight modulation reduces power use at the cost of color accuracy"
+msgstr ""
+"Moslaşuvçan orqa yoritiş modulyatsiyasi rang aniqligi hisobiga quvvat "
+"sarfini kamaytiradi"
+
+#: ui/OutputPanel.qml:519
+#, kde-format
+msgctxt "@label"
+msgid "Brightness:"
+msgstr "Yorqinlik:"
+
+#: ui/OutputPanel.qml:525
+#, kde-format
+msgctxt "@option:check"
+msgid "Control hardware brightness with DDC/CI"
+msgstr "DDC/CI yordamida apparat yorqinligini boşqariş"
+
+#: ui/OutputPanel.qml:531
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"DDC/CI is a feature supported by many monitors. Plasma can use it to adjust "
+"screen brightness with desktop controls, as if using the monitor's own "
+"hardware buttons and OSD menu."
+msgstr ""
+"DDC/CI köp monitorlar tomonidan qöllab-quvvatlanadigan xususiyatdir. Plasma "
+"monitordagi apparat tugmalari va OSD menyusidan foydalangandek, ekran "
+"yorqinligini iş stoli boşqaruvlari bilan sozlaş uçun undan foydalanişi "
+"mumkin."
+
+#: ui/OutputPanel.qml:568
+#, kde-format
+msgctxt "Brightness expressed in percentage form"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/OutputPanel.qml:579
+#, kde-format
+msgid "Automatically adapt to environment"
+msgstr "Atrof-muhitga avtomatik moslaşiş"
+
+#: ui/OutputPanel.qml:584
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Automatically adjust the screen’s brightness based on the lighting level of "
+"the environment, as detected by the device’s ambient light sensor. If you "
+"adjust the brightness manually, those adjustments will be remembered and "
+"taken into account."
+msgstr ""
+"Qurilmaning yoruğlik datçigi tomonidan aniqlangan atrof-muhit yoruğligi "
+"darajasi asosida ekran yorqinligini avtomatik sozlaydi. Agar siz yorqinlikni "
+"qölda sozlasangiz, uşbu sozlamalar eslab qolinadi va hisobga olinadi."
+
+#: ui/OutputPanel.qml:590
+#, kde-format
+msgctxt "@label"
+msgid "Sharpness:"
+msgstr "Ötkirlik (aniqlik):"
+
+#: ui/OutputPanel.qml:623
+#, kde-format
+msgctxt "@label"
+msgid "Extended Dynamic Range:"
+msgstr "Kengaytirilgan dinamik diapazon (EDR):"
+
+#: ui/OutputPanel.qml:629
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable EDR"
+msgstr "EDR-ni yoqiş"
+
+#: ui/OutputPanel.qml:635
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"EDR allows viewing HDR content on SDR displays by dynamically adjusting the "
+"backlight.<nl/><nl/>Note that this increases battery usage while viewing HDR "
+"content."
+msgstr ""
+"EDR orqa yoritişni dinamik sozlaş orqali SDR ekranlarda HDR kontentni köriş "
+"imkonini beradi.<nl/><nl/>Eʼtibor bering, bu HDR kontentni köriş paytida "
+"batareya sarfini oşiradi."
+
+#: ui/OutputPanel.qml:640
+#, kde-format
+msgid "Replica of:"
+msgstr "Quyidagining nusxasi:"
+
+#: ui/Panel.qml:65
+#, kde-format
+msgctxt "@label"
+msgid "Screen tearing:"
+msgstr "Ekran yirtilişi:"
+
+#: ui/Panel.qml:67
+#, kde-format
+msgctxt ""
+"@option:check The thing being allowed in fullscreen windows is screen tearing"
+msgid "Allow in fullscreen windows"
+msgstr "Töliq ekran oynalarida ruxsat beriş"
+
+#: ui/Panel.qml:72
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Screen tearing reduces latency with most displays. Note that not all "
+"graphics drivers support this setting."
+msgstr ""
+"Ekran yirtilişi köpçilik ekranlarda keçikişni kamaytiradi. Eʼtibor bering, "
+"hamma grafik drayverlari ham uşbu sozlamani qöllab-quvvatlamaydi."
+
+#: ui/RotationButton.qml:54
+#, kde-format
+msgid "90° Clockwise"
+msgstr "Soat yönalişi böyiça 90°"
+
+#: ui/RotationButton.qml:58
+#, kde-format
+msgid "Upside Down"
+msgstr "Teskari (töntarilgan)"
+
+#: ui/RotationButton.qml:62
+#, kde-format
+msgid "90° Counterclockwise"
+msgstr "Soat yönalişiga qarşi 90°"
+
+#: ui/RotationButton.qml:67
+#, kde-format
+msgid "No Rotation"
+msgstr "Aylantiriş yöq"
+
+#: ui/ScreenView.qml:53
+#, kde-format
+msgid "Drag screens to re-arrange them"
+msgstr "Ekranlarni qayta joylaştiriş uçun ularni suring"
