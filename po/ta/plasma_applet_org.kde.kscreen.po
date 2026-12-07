@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-04 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 16:04+0000\n"
 "PO-Revision-Date: 2022-05-24 21:41+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-i18n-doc@kde.org>\n"
@@ -17,33 +17,33 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 22.04.1\n"
 
-#: main.qml:26
+#: main.qml:25
 #, kde-format
 msgid "Presentation mode is enabled"
 msgstr "வில்லைக்காட்சி பயன்முறை இயக்கப்பட்டுள்ளது"
 
-#: main.qml:66
+#: main.qml:34
 #, kde-format
 msgid "Configure Display Settings…"
 msgstr "திரை குறித்த அமைப்புகளை மாற்று…"
 
-#: PresentationModeItem.qml:29
+#: PresentationModeItem.qml:30
 #, kde-format
 msgid "Enable Presentation Mode"
 msgstr "வில்லைக்காட்சி பயன்முறையை இயக்கு"
 
-#: PresentationModeItem.qml:39
+#: PresentationModeItem.qml:40
 #, kde-format
 msgid "User enabled presentation mode"
 msgstr "வில்லைக்காட்சி பயன்முறையை பயனர் இயக்கினார்"
 
-#: PresentationModeItem.qml:60
+#: PresentationModeItem.qml:61
 #, kde-format
 msgid ""
 "This will prevent your screen and computer from turning off automatically."
 msgstr "உங்கள் திரையோ கணினியோ தானாக முடங்குவதை இது தடுக்கும்."
 
-#: PresentationModeItem.qml:74
+#: PresentationModeItem.qml:75
 #, kde-format
 msgctxt "Some Application and n others enforce presentation mode"
 msgid "%2 and %1 other application are enforcing presentation mode."
@@ -53,13 +53,13 @@ msgstr[0] ""
 msgstr[1] ""
 "%2 என்பதும் இன்னும் %1 செயலிகளும் வில்லைக்காட்சி பயன்முறையை காட்டாயப்படுத்துகின்றன."
 
-#: PresentationModeItem.qml:80
+#: PresentationModeItem.qml:81
 #, kde-format
 msgctxt "Some Application enforce presentation mode"
 msgid "%1 is enforcing presentation mode."
 msgstr "%1 வில்லைக்காட்சி பயன்முறையை கட்டாயப்படுத்துகிறது."
 
-#: PresentationModeItem.qml:83
+#: PresentationModeItem.qml:84
 #, kde-format
 msgctxt ""
 "Some Application enforce presentation mode: Reason provided by the app"

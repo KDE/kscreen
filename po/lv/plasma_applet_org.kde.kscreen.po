@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-04 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 16:04+0000\n"
 "PO-Revision-Date: 2024-02-27 13:46+0200\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -19,33 +19,33 @@ msgstr ""
 "2);\n"
 "X-Generator: Lokalize 23.08.5\n"
 
-#: main.qml:26
+#: main.qml:25
 #, kde-format
 msgid "Presentation mode is enabled"
 msgstr "Ir ieslēgts prezentācijas režīms"
 
-#: main.qml:66
+#: main.qml:34
 #, kde-format
 msgid "Configure Display Settings…"
 msgstr "Konfigurēt displeja iestatījumus..."
 
-#: PresentationModeItem.qml:29
+#: PresentationModeItem.qml:30
 #, kde-format
 msgid "Enable Presentation Mode"
 msgstr "Ieslēgt prezentācijas režīmu"
 
-#: PresentationModeItem.qml:39
+#: PresentationModeItem.qml:40
 #, kde-format
 msgid "User enabled presentation mode"
 msgstr "Lietotājs ir ieslēdzis prezentācijas režīmu"
 
-#: PresentationModeItem.qml:60
+#: PresentationModeItem.qml:61
 #, kde-format
 msgid ""
 "This will prevent your screen and computer from turning off automatically."
 msgstr "Šis liegs ekrānam un datoram automātiski izslēgties."
 
-#: PresentationModeItem.qml:74
+#: PresentationModeItem.qml:75
 #, kde-format
 msgctxt "Some Application and n others enforce presentation mode"
 msgid "%2 and %1 other application are enforcing presentation mode."
@@ -54,13 +54,13 @@ msgstr[0] "„%2“ un vēl %1 programma uzspiež prezentācijas režīmu."
 msgstr[1] "„%2“ un vēl %1 programmas uzspiež prezentācijas režīmu."
 msgstr[2] "„%2“ un vēl %1 programmu uzspiež prezentācijas režīmu."
 
-#: PresentationModeItem.qml:80
+#: PresentationModeItem.qml:81
 #, kde-format
 msgctxt "Some Application enforce presentation mode"
 msgid "%1 is enforcing presentation mode."
 msgstr "„%1“ uzspiež prezentācijas režīmu."
 
-#: PresentationModeItem.qml:83
+#: PresentationModeItem.qml:84
 #, kde-format
 msgctxt ""
 "Some Application enforce presentation mode: Reason provided by the app"

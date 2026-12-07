@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-04 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 16:04+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -16,33 +16,33 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: main.qml:26
+#: main.qml:25
 #, kde-format
 msgid "Presentation mode is enabled"
 msgstr "Taqdimot rejimi yoqilgan"
 
-#: main.qml:66
+#: main.qml:34
 #, kde-format
 msgid "Configure Display Settings…"
 msgstr "Displey sozlamalarini sozlaş…"
 
-#: PresentationModeItem.qml:29
+#: PresentationModeItem.qml:30
 #, kde-format
 msgid "Enable Presentation Mode"
 msgstr "Taqdimot rejimini yoqiş"
 
-#: PresentationModeItem.qml:39
+#: PresentationModeItem.qml:40
 #, kde-format
 msgid "User enabled presentation mode"
 msgstr "Foydalanuvçi taqdimot rejimini yoqdi"
 
-#: PresentationModeItem.qml:60
+#: PresentationModeItem.qml:61
 #, kde-format
 msgid ""
 "This will prevent your screen and computer from turning off automatically."
 msgstr "Bu ekranning va kompyuterning avtomatik öçişini oldini oladi."
 
-#: PresentationModeItem.qml:74
+#: PresentationModeItem.qml:75
 #, kde-format
 msgctxt "Some Application and n others enforce presentation mode"
 msgid "%2 and %1 other application are enforcing presentation mode."
@@ -50,13 +50,13 @@ msgid_plural "%2 and %1 other applications are enforcing presentation mode."
 msgstr[0] "%2 va yana %1 ta ilova taqdimot rejimini majburiy uşlab turibdi."
 msgstr[1] "%2 va yana %1 ta ilova taqdimot rejimini majburiy uşlab turibdi."
 
-#: PresentationModeItem.qml:80
+#: PresentationModeItem.qml:81
 #, kde-format
 msgctxt "Some Application enforce presentation mode"
 msgid "%1 is enforcing presentation mode."
 msgstr "%1 taqdimot rejimini majburan yoqmoqda."
 
-#: PresentationModeItem.qml:83
+#: PresentationModeItem.qml:84
 #, kde-format
 msgctxt ""
 "Some Application enforce presentation mode: Reason provided by the app"
