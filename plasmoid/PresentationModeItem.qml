@@ -34,26 +34,10 @@ ColumnLayout {
         text: i18n("Enable Presentation Mode")
 
         onToggled: {
-            // disable Switch while job is running
-            enabled = false;
-
-            const service = pmSource.serviceForSource("PowerDevil"); // qmllint disable unqualified
-
             if (checked) {
-                const op = service.operationDescription("beginSuppressingScreenPowerManagement");
-                op.reason = i18n("User enabled presentation mode");
-
-                const job = service.startOperationCall(op);
-                job.finished.connect(job => {
-                    enabled = true;
-                });
+                inhibitionControl.inhibit(i18n("User enabled presentation mode"));
             } else {
-                const op = service.operationDescription("stopSuppressingScreenPowerManagement");
-
-                const job = service.startOperationCall(op);
-                job.finished.connect(job => {
-                    enabled = true;
-                });
+                inhibitionControl.uninhibit();
             }
         }
     }
