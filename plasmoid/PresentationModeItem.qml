@@ -13,7 +13,7 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.components as PlasmaComponents3
 import org.kde.plasma.extras as PlasmaExtras
-import org.kde.plasma.plasmoid
+import org.kde.plasma.private.inhibition
 
 ColumnLayout {
     id: root
@@ -21,6 +21,10 @@ ColumnLayout {
     property alias checked: presentationModeSwitch.checked
 
     spacing: Kirigami.Units.smallSpacing
+
+    InhibitionControl {
+        id: inhibitionControl
+    }
 
     PlasmaComponents3.Switch {
         id: presentationModeSwitch
@@ -66,22 +70,22 @@ ColumnLayout {
         Layout.fillWidth: true
         Layout.leftMargin: presentationModeSwitch.indicator.width + presentationModeSwitch.spacing
 
-        iconSource: Plasmoid.inhibitions.length > 0 ? Plasmoid.inhibitions[0].icon || "" : "" // qmllint disable missing-property
+        iconSource: inhibitionControl.requestedInhibitions.length > 0 ? inhibitionControl.requestedInhibitions[0].icon || "" : ""
         text: {
-            const inhibitions = Plasmoid.inhibitions; // qmllint disable missing-property
+            const inhibitions = inhibitionControl.requestedInhibitions;
             const inhibition = inhibitions[0];
             if (inhibitions.length > 1) {
                 return i18ncp("Some Application and n others enforce presentation mode",
                               "%2 and %1 other application are enforcing presentation mode.",
                               "%2 and %1 other applications are enforcing presentation mode.",
-                              inhibitions.length - 1, inhibition.name) // plural only works on %1
+                              inhibitions.length - 1, inhibition.prettyName) // plural only works on %1
             } else if (inhibitions.length === 1) {
                 if (!inhibition.reason) {
                     return i18nc("Some Application enforce presentation mode",
-                                 "%1 is enforcing presentation mode.", inhibition.name)
+                                 "%1 is enforcing presentation mode.", inhibition.prettyName)
                 } else {
                     return i18nc("Some Application enforce presentation mode: Reason provided by the app",
-                                 "%1 is enforcing presentation mode: %2", inhibition.name, inhibition.reason)
+                                 "%1 is enforcing presentation mode: %2", inhibition.prettyName, inhibition.reason)
                 }
             } else {
                 return "";

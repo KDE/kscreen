@@ -22,6 +22,7 @@ Dependencies:
     'frameworks/kirigami': '@latest-kf6'
     'frameworks/kitemmodels': '@latest-kf6'
     'plasma/libplasma': '@same'
+    'plasma/plasma-workspace': '@same'
     'plasma/libkscreen': '@same'
     'plasma/layer-shell-qt': '@same'
 

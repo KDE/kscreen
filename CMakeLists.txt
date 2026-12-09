@@ -76,6 +76,7 @@ set_package_properties(WaylandProtocols PROPERTIES
 )
 
 ecm_find_qmlmodule(org.kde.kitemmodels REQUIRED)
+ecm_find_qmlmodule(org.kde.plasma.private.inhibition REQUIRED)
 
 ecm_set_disabled_deprecation_versions(QT 6.8.0
     KF 6.32.0
