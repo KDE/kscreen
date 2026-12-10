@@ -141,7 +141,7 @@ Window {
                                         source: Qt.resolvedUrl("plasma-symbolic.svg")
                                         // TODO once QTBUG-135232 is fixed, switch back to color: "white"
                                         // and setting the color management parameters instead
-                                        color: Qt.rgba(HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, 1.0)
+                                        color: Color.rgba(HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, 1.0)
                                         width: hdrCalibration.tenPercentSize
                                         height: hdrCalibration.tenPercentSize
                                         anchors.centerIn: parent
@@ -169,7 +169,7 @@ Window {
                         onMoved: {
                             if (value != HdrCalibrator.peakBrightnessOverride) {
                                 HdrCalibrator.peakBrightnessOverride = value;
-                                hdrIcon.color = Qt.rgba(HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, 1.0);
+                                hdrIcon.color = Color.rgba(HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, 1.0);
                             }
                         }
                     }
@@ -180,7 +180,7 @@ Window {
                         value: HdrCalibrator.peakBrightnessOverride
                         onValueModified: {
                             HdrCalibrator.peakBrightnessOverride = value;
-                            hdrIcon.color = Qt.rgba(HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, 1.0);
+                            hdrIcon.color = Color.rgba(HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, HdrCalibrator.peakBrightnessOverride / 2550, 1.0);
                         }
                     }
                     QQC2.Button {
