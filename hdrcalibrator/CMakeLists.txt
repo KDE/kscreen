@@ -14,6 +14,7 @@ ecm_target_qml_sources(hdrcalibrator
 
 qt6_generate_wayland_protocol_client_sources(hdrcalibrator
     FILES ${WaylandProtocols_DATADIR}/staging/color-management/color-management-v1.xml
+    PRIVATE_CODE
 )
 
 target_sources(hdrcalibrator PUBLIC
