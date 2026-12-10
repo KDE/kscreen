@@ -26,7 +26,6 @@ ColumnLayout {
     StackLayout {
         id: panelView
         currentIndex: root.selectedOutput
-        Layout.preferredHeight: children[currentIndex]?.implicitHeight || Layout.preferredHeight
 
         Layout.fillWidth: true
 
@@ -34,9 +33,19 @@ ColumnLayout {
             id: panelsRepeater
             model: kcm.outputModel
             OutputPanel {
+                id: outputPanel
                 Kirigami.FormAlignmentGroup.group: alignmentGroup
                 enabledOutputs: root.enabledOutputs
                 onReorder: root.reorder()
+
+                // StackLayout has no currentItem property and going via children[currentIndex]
+                // is problematic because the Repater is also a child (BUG 527131).
+                Binding {
+                    target: panelView
+                    property: "Layout.preferredHeight"
+                    value: outputPanel.implicitHeight
+                    when: outputPanel.StackLayout.isCurrentItem
+                }
             }
 
             // "Since 6.5, inserting/removing a new Item at an index less than or equal to the current
