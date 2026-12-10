@@ -40,11 +40,9 @@ find_package(Qt6GuiPrivate ${QT_MIN_VERSION} REQUIRED NO_MODULE)
 
 find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
     Config
-    DBusAddons
     I18n
     KCMUtils
     Svg
-    XmlGui
     Crash
     Service
 )
