@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-16 02:44+0000\n"
+"POT-Creation-Date: 2026-12-10 11:28+0000\n"
 "PO-Revision-Date: 2026-09-19 20:17+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -686,18 +686,18 @@ msgstr ""
 msgid "Replica of:"
 msgstr "Kopie von:"
 
-#: ui/Panel.qml:70
+#: ui/Panel.qml:79
 #, kde-format
 msgid "Legacy applications (X11):"
 msgstr "Alte Anwendungen (X11):"
 
-#: ui/Panel.qml:73
+#: ui/Panel.qml:82
 #, kde-format
 msgctxt "The apps themselves should scale to fit the displays"
 msgid "Apply scaling themselves"
 msgstr "Skalierung selbst durchführen"
 
-#: ui/Panel.qml:78
+#: ui/Panel.qml:87
 #, kde-format
 msgid ""
 "Legacy applications that support scaling will use it and look crisp, however "
@@ -707,13 +707,13 @@ msgstr ""
 "durchführen und scharf dargestellt. Wenn keine Unterstützung durch die "
 "Anwendung besteht, wird keinerlei Skalierung erfolgen."
 
-#: ui/Panel.qml:84
+#: ui/Panel.qml:93
 #, kde-format
 msgctxt "The system will perform the x11 apps scaling"
 msgid "Scaled by the system"
 msgstr "Skalierung durch das System"
 
-#: ui/Panel.qml:89
+#: ui/Panel.qml:98
 #, kde-format
 msgid ""
 "All legacy applications will be scaled by the system to the correct size, "
@@ -722,20 +722,20 @@ msgstr ""
 "Alle alten Anwendungen werden durch das System auf die korrekte Größe "
 "skaliert, allerdings immer etwas verschwommen dargestellt."
 
-#: ui/Panel.qml:94
+#: ui/Panel.qml:103
 #, kde-format
 msgctxt "@label"
 msgid "Screen tearing:"
 msgstr "Screen Tearing:"
 
-#: ui/Panel.qml:96
+#: ui/Panel.qml:105
 #, kde-format
 msgctxt ""
 "@option:check The thing being allowed in fullscreen windows is screen tearing"
 msgid "Allow in fullscreen windows"
 msgstr "Im Vollbildmodus erlauben"
 
-#: ui/Panel.qml:101
+#: ui/Panel.qml:110
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""

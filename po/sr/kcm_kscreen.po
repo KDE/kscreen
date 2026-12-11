@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_displayconfiguration\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-16 02:44+0000\n"
+"POT-Creation-Date: 2026-12-10 11:28+0000\n"
 "PO-Revision-Date: 2026-10-02 11:27+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -665,18 +665,18 @@ msgstr ""
 msgid "Replica of:"
 msgstr "Пресликава:"
 
-#: ui/Panel.qml:70
+#: ui/Panel.qml:79
 #, kde-format
 msgid "Legacy applications (X11):"
 msgstr "Стари програми (икс11):"
 
-#: ui/Panel.qml:73
+#: ui/Panel.qml:82
 #, kde-format
 msgctxt "The apps themselves should scale to fit the displays"
 msgid "Apply scaling themselves"
 msgstr "сами примењују скалирање"
 
-#: ui/Panel.qml:78
+#: ui/Panel.qml:87
 #, kde-format
 msgid ""
 "Legacy applications that support scaling will use it and look crisp, however "
@@ -685,13 +685,13 @@ msgstr ""
 "Стари програми који подржавају скалирање користиће га и изгледаће оштро, али "
 "они који га не подржавају неће уопште бити скалирани."
 
-#: ui/Panel.qml:84
+#: ui/Panel.qml:93
 #, kde-format
 msgctxt "The system will perform the x11 apps scaling"
 msgid "Scaled by the system"
 msgstr "скалира их систем"
 
-#: ui/Panel.qml:89
+#: ui/Panel.qml:98
 #, kde-format
 msgid ""
 "All legacy applications will be scaled by the system to the correct size, "
@@ -700,20 +700,20 @@ msgstr ""
 "Систем ће скалирати све старе програме на одговарајућу величину, али ће они "
 "увек изгледати мало мутно."
 
-#: ui/Panel.qml:94
+#: ui/Panel.qml:103
 #, kde-format
 msgctxt "@label"
 msgid "Screen tearing:"
 msgstr "Цепање слике:"
 
-#: ui/Panel.qml:96
+#: ui/Panel.qml:105
 #, kde-format
 msgctxt ""
 "@option:check The thing being allowed in fullscreen windows is screen tearing"
 msgid "Allow in fullscreen windows"
 msgstr "Дозволи у прозорима преко целог екрана"
 
-#: ui/Panel.qml:101
+#: ui/Panel.qml:110
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
