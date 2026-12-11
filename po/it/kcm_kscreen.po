@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_displayconfiguration\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 11:24+0000\n"
+"POT-Creation-Date: 2026-12-10 11:12+0000\n"
 "PO-Revision-Date: 2026-05-08 11:22+0200\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -672,20 +672,20 @@ msgstr ""
 msgid "Replica of:"
 msgstr "Replica di:"
 
-#: ui/Panel.qml:65
+#: ui/Panel.qml:74
 #, kde-format
 msgctxt "@label"
 msgid "Screen tearing:"
 msgstr "Tearing dello schermo"
 
-#: ui/Panel.qml:67
+#: ui/Panel.qml:76
 #, kde-format
 msgctxt ""
 "@option:check The thing being allowed in fullscreen windows is screen tearing"
 msgid "Allow in fullscreen windows"
 msgstr "Consenti nelle finestre a schermo intero"
 
-#: ui/Panel.qml:72
+#: ui/Panel.qml:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""

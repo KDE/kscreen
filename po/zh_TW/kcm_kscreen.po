@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 11:24+0000\n"
+"POT-Creation-Date: 2026-12-10 11:12+0000\n"
 "PO-Revision-Date: 2026-05-12 03:15+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -641,20 +641,20 @@ msgstr ""
 msgid "Replica of:"
 msgstr "複本來源："
 
-#: ui/Panel.qml:65
+#: ui/Panel.qml:74
 #, kde-format
 msgctxt "@label"
 msgid "Screen tearing:"
 msgstr "螢幕撕裂："
 
-#: ui/Panel.qml:67
+#: ui/Panel.qml:76
 #, kde-format
 msgctxt ""
 "@option:check The thing being allowed in fullscreen windows is screen tearing"
 msgid "Allow in fullscreen windows"
 msgstr "在全螢幕視窗中允許"
 
-#: ui/Panel.qml:72
+#: ui/Panel.qml:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""

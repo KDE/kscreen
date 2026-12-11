@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 11:24+0000\n"
+"POT-Creation-Date: 2026-12-10 11:12+0000\n"
 "PO-Revision-Date: 2024-12-15 17:37+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -666,20 +666,20 @@ msgstr ""
 msgid "Replica of:"
 msgstr "प्रतिकृति:"
 
-#: ui/Panel.qml:65
+#: ui/Panel.qml:74
 #, kde-format
 msgctxt "@label"
 msgid "Screen tearing:"
 msgstr "स्क्रीन फाड़ना:"
 
-#: ui/Panel.qml:67
+#: ui/Panel.qml:76
 #, kde-format
 msgctxt ""
 "@option:check The thing being allowed in fullscreen windows is screen tearing"
 msgid "Allow in fullscreen windows"
 msgstr "पूर्णस्क्रीन विंडो में अनुमति दें"
 
-#: ui/Panel.qml:72
+#: ui/Panel.qml:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""

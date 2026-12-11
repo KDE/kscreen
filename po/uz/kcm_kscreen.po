@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 11:24+0000\n"
+"POT-Creation-Date: 2026-12-10 11:12+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -666,20 +666,20 @@ msgstr ""
 msgid "Replica of:"
 msgstr "Quyidagining nusxasi:"
 
-#: ui/Panel.qml:65
+#: ui/Panel.qml:74
 #, kde-format
 msgctxt "@label"
 msgid "Screen tearing:"
 msgstr "Ekran yirtilişi:"
 
-#: ui/Panel.qml:67
+#: ui/Panel.qml:76
 #, kde-format
 msgctxt ""
 "@option:check The thing being allowed in fullscreen windows is screen tearing"
 msgid "Allow in fullscreen windows"
 msgstr "Töliq ekran oynalarida ruxsat beriş"
 
-#: ui/Panel.qml:72
+#: ui/Panel.qml:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""

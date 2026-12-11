@@ -43,7 +43,7 @@ msgstr "Lietotājs ir ieslēdzis prezentācijas režīmu"
 #, kde-format
 msgid ""
 "This will prevent your screen and computer from turning off automatically."
-msgstr "Šis liegs ekrānam un datoram automātiski izslēgties."
+msgstr "Tas neļaus ekrānam un datoram automātiski izslēgties."
 
 #: PresentationModeItem.qml:75
 #, kde-format
