@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 14:28+0000\n"
-"PO-Revision-Date: 2026-10-02 11:27+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -20,19 +20,17 @@ msgstr ""
 "X-Environment: kde\n"
 
 #: osdaction.cpp:34
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Use all screens"
-msgstr "Користи само спољашњи екран"
+msgstr "Користи све екране"
 
 #: osdaction.cpp:36
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Only use external screen"
 msgid_plural "Only use external screens"
-msgstr[0] "Користи само спољашњи екран"
-msgstr[1] "Користи само спољашњи екран"
-msgstr[2] "Користи само спољашњи екран"
+msgstr[0] "Користи само спољашње екране"
+msgstr[1] "Користи само спољашње екране"
+msgstr[2] "Користи само спољашње екране"
 msgstr[3] "Користи само спољашњи екран"
 
 #: osdaction.cpp:38
