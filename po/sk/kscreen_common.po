@@ -17,14 +17,12 @@ msgstr ""
 "X-Generator: Lokalize 23.08.3\n"
 
 #: osdaction.cpp:34
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Use all screens"
-msgstr "Používať iba externý displej"
+msgstr "Používať všetky obrazovky"
 
 #: osdaction.cpp:36
-#, fuzzy, kde-format
-#| msgid "Only use external screen"
+#, kde-format
 msgid "Only use external screen"
 msgid_plural "Only use external screens"
 msgstr[0] "Používať iba externý displej"
