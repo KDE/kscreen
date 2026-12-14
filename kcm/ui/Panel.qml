@@ -56,11 +56,6 @@ ColumnLayout {
         }
     }
 
-    Kirigami.Separator {
-        Layout.alignment: Qt.AlignCenter
-        implicitWidth: globalSettingsGroup.width
-    }
-
     Kirigami.Form {
         id: globalSettingsForm
         Kirigami.FormAlignmentGroup.group: alignmentGroup
@@ -69,6 +64,7 @@ ColumnLayout {
 
         Kirigami.FormGroup {
             id: globalSettingsGroup
+            title: i18nc("@title:group device-independent setting, currently only tearing", "Global settings")
 
             Kirigami.FormEntry {
                 title: i18nc("@label", "Screen tearing:")
