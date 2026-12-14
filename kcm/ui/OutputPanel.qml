@@ -28,6 +28,7 @@ Kirigami.Form {
     signal reorder()
 
     Kirigami.FormGroup {
+        title: i18nc("@title:group contains resolution, refresh rate and similar", "General display options")
         Kirigami.FormEntry {
             title: i18nc("@label for a checkbox that says 'Enabled'", "Device:")
             visible: kcm.multipleScreensAvailable
@@ -55,12 +56,48 @@ Kirigami.Form {
                     checked: element.priority === 1
                     onToggled: element.priority = 1
                 }
+            }
 
-                Kirigami.ContextualHelpButton {
-                    toolTipText: xi18nc("@info", "This determines which screen your main desktop appears on, along with any Plasma Panels in it. Some older games also use this setting to decide which screen to appear on.<nl/><nl/>It has no effect on what screen notifications or other windows appear on.")
+            trailingItems: Kirigami.ContextualHelpButton {
+                toolTipText: xi18nc("@info", "This determines which screen your main desktop appears on, along with any Plasma Panels in it. Some older games also use this setting to decide which screen to appear on.<nl/><nl/>It has no effect on what screen notifications or other windows appear on.")
+            }
+        }
+
+        Kirigami.FormEntry {
+            title: i18n("Replica of:")
+            visible: contentItem.count > 0
+            contentItem: QQC2.ComboBox {
+                Layout.minimumWidth: root.comboboxWidth
+                Layout.maximumWidth: Kirigami.Units.gridUnit * 14
+                model: element.replicationSourceModelWithNumbers
+                textRole: "display"
+
+                onModelChanged: enabled = (count > 1);
+                onCountChanged: enabled = (count > 1);
+
+                Component.onCompleted: currentIndex = element.replicationSourceIndex;
+                onActivated: element.replicationSourceIndex = currentIndex;
+
+                delegate: QQC2.ItemDelegate {
+                    width: parent.width
+                    contentItem: RowLayout {
+                        spacing: Kirigami.Units.largeSpacing
+                        OutputNumberBadge {
+                            number: modelData.number
+                        }
+
+                        QQC2.Label {
+                            text: modelData.display
+                            elide: Text.ElideRight
+                            Layout.fillWidth: true
+                        }
+                    }
+                    highlighted: index === parent.currentIndex
                 }
             }
         }
+
+        Kirigami.FormSeparator { }
 
         Kirigami.FormEntry {
             title: i18n("Resolution:")
@@ -151,6 +188,31 @@ Kirigami.Form {
         }
 
         Kirigami.FormEntry {
+            title: i18n("Overscan:")
+            visible: element.capabilities & KScreen.Output.Capability.Overscan
+            contentItem: QQC2.SpinBox {
+                id: overscanSpinbox
+
+                Layout.maximumWidth: root.maxSpinboxWidth
+
+                from: 0
+                to: 100
+                value: element.overscan
+                onValueModified: element.overscan = value
+                textFromValue: (value, locale) =>
+                i18nc("Overscan expressed in percentage form", "%1%", value)
+                valueFromText: (text, locale) =>
+                Number.fromLocaleString(locale, text.replace("%", ""))
+            }
+
+            trailingItems: Kirigami.ContextualHelpButton {
+                toolTipText: xi18nc("@info", "Determines how much padding is put around the image sent to the display to compensate for part of the content being cut off around the edges.<nl/><nl/>This is sometimes needed when using a TV as a screen.")
+            }
+        }
+
+        Kirigami.FormSeparator { }
+
+        Kirigami.FormEntry {
             title: i18n("Refresh rate:")
             contentItem: RowLayout {
                 Layout.fillWidth: false
@@ -197,30 +259,10 @@ Kirigami.Form {
                 Component.onCompleted: currentIndex = indexOfValue(element.vrrPolicy);
             }
         }
+    }
 
-        Kirigami.FormEntry {
-            title: i18n("Overscan:")
-            visible: element.capabilities & KScreen.Output.Capability.Overscan
-            contentItem: QQC2.SpinBox {
-                id: overscanSpinbox
-
-                Layout.maximumWidth: root.maxSpinboxWidth
-
-                from: 0
-                to: 100
-                value: element.overscan
-                onValueModified: element.overscan = value
-                textFromValue: (value, locale) =>
-                i18nc("Overscan expressed in percentage form", "%1%", value)
-                valueFromText: (text, locale) =>
-                Number.fromLocaleString(locale, text.replace("%", ""))
-            }
-
-            trailingItems: Kirigami.ContextualHelpButton {
-                toolTipText: xi18nc("@info", "Determines how much padding is put around the image sent to the display to compensate for part of the content being cut off around the edges.<nl/><nl/>This is sometimes needed when using a TV as a screen.")
-            }
-        }
-
+    Kirigami.FormGroup {
+        title: i18nc("@title:group", "Color and brightness")
         Kirigami.FormEntry {
             title: i18n("RGB range:")
             visible: element.capabilities & KScreen.Output.Capability.RgbRange
@@ -479,6 +521,8 @@ Due to graphics driver limitations, the actually used resolution cannot be known
             }
         }
 
+        Kirigami.FormSeparator { }
+
         Kirigami.FormEntry {
             title: i18nc("@label", "Adaptive Backlight Modulation:")
             visible: (element.capabilities & KScreen.Output.Capability.AbmLevel)
@@ -633,40 +677,6 @@ Due to graphics driver limitations, the actually used resolution cannot be known
 
             trailingItems: Kirigami.ContextualHelpButton {
                 toolTipText: xi18nc("@info:tooltip", "EDR allows viewing HDR content on SDR displays by dynamically adjusting the backlight.<nl/><nl/>Note that this increases battery usage while viewing HDR content.")
-            }
-        }
-
-        Kirigami.FormEntry {
-            title: i18n("Replica of:")
-            visible: contentItem.count > 0
-            contentItem: QQC2.ComboBox {
-                Layout.minimumWidth: root.comboboxWidth
-                Layout.maximumWidth: Kirigami.Units.gridUnit * 14
-                model: element.replicationSourceModelWithNumbers
-                textRole: "display"
-
-                onModelChanged: enabled = (count > 1);
-                onCountChanged: enabled = (count > 1);
-
-                Component.onCompleted: currentIndex = element.replicationSourceIndex;
-                onActivated: element.replicationSourceIndex = currentIndex;
-
-                delegate: QQC2.ItemDelegate {
-                    width: parent.width
-                    contentItem: RowLayout {
-                        spacing: Kirigami.Units.largeSpacing
-                        OutputNumberBadge {
-                            number: modelData.number
-                        }
-
-                        QQC2.Label {
-                            text: modelData.display
-                            elide: Text.ElideRight
-                            Layout.fillWidth: true
-                        }
-                    }
-                    highlighted: index === parent.currentIndex
-                }
             }
         }
     }
