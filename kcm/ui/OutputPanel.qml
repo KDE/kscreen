@@ -184,7 +184,78 @@ Kirigami.Form {
         }
 
         Kirigami.FormEntry {
-            contentItem: Orientation {}
+            id: orientationEntry
+            title: i18n("Orientation:")
+            visible: element.capabilities & KScreen.Output.Capability.AutoRotation
+            contentItem: QQC2.RadioButton {
+                id: autoRotateRadio
+                text: i18n("Automatic")
+                checked: orientationEntry.enabled && element.autoRotate != KScreen.Output.AutoRotatePolicy.Never
+                onToggled: {
+                    if (element.autoRotate == KScreen.Output.AutoRotatePolicy.Never) {
+                        element.autoRotate = KScreen.Output.AutoRotatePolicy.InTabletMode
+                    } else {
+                        element.autoRotate = KScreen.Output.AutoRotatePolicy.Never
+                    }
+                }
+            }
+        }
+
+        Kirigami.FormEntry {
+            visible: kcm.tabletModeAvailable
+            contentItem: QQC2.CheckBox {
+                id: autoRotateOnlyInTabletMode
+                Layout.fillWidth: true
+                Layout.leftMargin: mirrored ? 0 : autoRotateRadio.indicator.width + autoRotateRadio.spacing
+                Layout.rightMargin: !mirrored ? 0 : autoRotateRadio.indicator.width + autoRotateRadio.spacing
+
+                text: i18n("Only when in tablet mode")
+                enabled: autoRotateRadio.checked
+                checked: enabled && element.autoRotate == KScreen.Output.AutoRotatePolicy.InTabletMode
+                onToggled: {
+                    if (element.autoRotate == KScreen.Output.AutoRotatePolicy.Always) {
+                        element.autoRotate = KScreen.Output.AutoRotatePolicy.InTabletMode
+                    } else {
+                        element.autoRotate = KScreen.Output.AutoRotatePolicy.Always
+                    }
+                }
+            }
+        }
+
+        Kirigami.FormEntry {
+            visible: element.capabilities & KScreen.Output.Capability.AutoRotation
+            contentItem: QQC2.RadioButton {
+                id: manualRotateRadio
+                text: i18n("Manual")
+                checked: element.autoRotate == KScreen.Output.AutoRotatePolicy.Never || !orientationEntry.enabled
+                onToggled: element.autoRotate = KScreen.Output.AutoRotatePolicy.Never
+            }
+        }
+
+        Kirigami.FormEntry {
+            title: element.capabilities & KScreen.Output.Capability.AutoRotation ? "" : orientationEntry.title
+            Kirigami.FormData.labelAlignment: Qt.AlignVCenter
+            contentItem: RowLayout {
+                id: orientation
+                enabled: !element.autoRotate || !orientationEntry.enabled || !orientationEntry.visible
+
+                QQC2.ButtonGroup {
+                    buttons: orientation.children
+                }
+
+                RotationButton {
+                    value: 0
+                }
+                RotationButton {
+                    value: 90
+                }
+                RotationButton {
+                    value: 180
+                }
+                RotationButton {
+                    value: 270
+                }
+            }
         }
 
         Kirigami.FormEntry {
