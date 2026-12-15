@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kscreen package.
 #
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-25 00:46+0000\n"
-"PO-Revision-Date: 2026-11-30 15:33+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -64,8 +65,8 @@ msgid ""
 "To determine the maximum brightness of the screen, adjust the slider until "
 "the logo is barely visible"
 msgstr ""
-"Lai noteiktu ekrāna maksimālo gaišumu, pārvietojiet slīdni līdz brīdim, kad "
-"logotipu tikko kā redzat"
+"Lai noteiktu ekrāna maksimālo spilgtumu, pārvietojiet slīdni, līdz logotips "
+"ir tikko saskatāms"
 
 #: Main.qml:390
 #, kde-format
@@ -76,11 +77,11 @@ msgid ""
 "To avoid brightness fluctuations, it's recommended to not exceed the "
 "display's maximum average brightness of %1cd/m²"
 msgstr ""
-"Pielāgojiet, cik gaišs ir „100 %“ gaišums slīdnī parastajos gaišuma "
-"iestatījumos. Padariet to tik gaišu, cik vēlaties lietot, kamēr vien HDR "
-"attēli izskatās labi un krāsu pārejas ir vienmērīgas.\n"
-"Lai novērstu gaišuma fluktuācijas, ieteicams nepārsniegt displeja maksimālo "
-"vidējo gaišumu, kas ir %1 cd/m²"
+"Pielāgojiet, cik spilgts ir „100 %“ parastajā spilgtuma slīdnī. Iestatiet to "
+"tik spilgtu, cik jebkad to lietotu, kamēr vien HDR attēls joprojām izskatās "
+"labi un krāsu pārejas ir vienmērīgas.\n"
+"Lai novērstu spilgtuma svārstības, ieteicams nepārsniegt displeja maksimālo "
+"vidējo spilgtumu, kas ir %1 cd/m²"
 
 #: Main.qml:392
 #, kde-format
@@ -89,9 +90,9 @@ msgid ""
 "it as bright as you'd ever use it, as long as the HDR image still looks good "
 "and the gradients are smooth."
 msgstr ""
-"Pielāgojiet, cik gaišs ir „100 %“ gaišums slīdnī parastajos gaišuma "
-"iestatījumos. Padariet to tik gaišu, cik vēlaties lietot, kamēr vien HDR "
-"attēli izskatās labi un krāsu pārejas ir vienmērīgas."
+"Pielāgojiet, cik spilgts ir „100 %“ parastajā spilgtuma slīdnī. Iestatiet to "
+"tik spilgtu, cik jebkad to lietotu, kamēr vien HDR attēls joprojām izskatās "
+"labi un krāsu pārejas ir vienmērīgas."
 
 #: Main.qml:439
 #, kde-format
@@ -101,7 +102,7 @@ msgstr "Maksimālais spilgtums: %1 cd/m²"
 #: Main.qml:460
 #, kde-format
 msgid "Reference luminance / paper white: %1cd/m²"
-msgstr "Atsauces spilgtums / papīra balts: %1 cd/m²"
+msgstr "Atsauces spilgtums / papīra baltums: %1 cd/m²"
 
 #: Main.qml:471
 #, kde-format
@@ -113,7 +114,7 @@ msgstr "Pieņemt, ka „Windows“ HDR lietojumprogrammas ir kalibrētas šim ek
 #, kde-format
 msgctxt "@action:button"
 msgid "Done"
-msgstr "Pabeigts"
+msgstr "Gatavs"
 
 #: Main.qml:492
 #, kde-format
@@ -128,9 +129,9 @@ msgid ""
 "this system wide configuration conflicts with. If this option is set, their "
 "calibration settings will work as expected on this specific display."
 msgstr ""
-"Daudzas „Windows“ programmas nāk ar saviem kalibrācijas iestatījumiem, kas "
-"konfliktē ar šo sistēmas konfigurāciju. Ja ir ieslēgta šī opcija, to "
-"kalibrācijas iestatījumi darbosies tā, kā tas ir paredzēts šajā displejā."
+"Daudzām „Windows“ programmām ir savi kalibrācijas iestatījumi, kas konfliktē "
+"ar šo sistēmas mēroga konfigurāciju. Ja šī opcija ir ieslēgta, to "
+"kalibrācijas iestatījumi šajā displejā darbosies, kā paredzēts."
 
 #, fuzzy
 #~| msgid ""

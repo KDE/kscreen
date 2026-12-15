@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 11:12+0000\n"
-"PO-Revision-Date: 2026-11-30 15:36+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -27,7 +28,7 @@ msgstr "Implementācijas kļūda"
 #: kcm.cpp:221
 #, kde-format
 msgid "Outputs changed while trying to apply settings"
-msgstr "Iestatījumu pielietošanas laikā ir mainītas izvades"
+msgstr "Iestatījumu lietošanas laikā mainījās izvades"
 
 #: output_model.cpp:103
 #, kde-format
@@ -49,7 +50,7 @@ msgstr "%1 × %2 (%3:%4)"
 #: output_model.cpp:909 output_model.cpp:926
 #, kde-format
 msgid "Replicated by other output"
-msgstr "Kopēt ar citu izvadi"
+msgstr "Replicēta citā izvadē"
 
 #: output_model.cpp:913 output_model.cpp:931
 #, kde-format
@@ -158,14 +159,14 @@ msgctxt "@info"
 msgid ""
 "Gaps between displays are not supported. Make sure all displays are touching."
 msgstr ""
-"Spraugas starp displejiem netiek atbalstīties. Pārliecinieties, ka visi "
+"Spraugas starp displejiem netiek atbalstītas. Pārliecinieties, ka visi "
 "displeji saskaras."
 
 #: ui/main.qml:129
 #, kde-format
 msgctxt "The argument contains the reason for the failure"
 msgid "Couldn’t apply display configuration: %1"
-msgstr "Neizdevās pielietot displeja konfigurāciju: %1"
+msgstr "Neizdevās lietot displeja konfigurāciju: %1"
 
 #: ui/main.qml:135
 #, kde-format
@@ -186,7 +187,7 @@ msgstr ""
 #: ui/main.qml:204
 #, kde-format
 msgid "Outputs could not be saved due to error."
-msgstr "Izvades nevar saglabāt kļūdas dēļ."
+msgstr "Kļūdas dēļ neizdevās saglabāt izvades."
 
 #: ui/main.qml:221
 #, kde-format
@@ -282,7 +283,7 @@ msgstr "Ieslēgts"
 #: ui/OutputPanel.qml:47
 #, kde-format
 msgid "Change Screen Priorities…"
-msgstr "Mainīt ekrāna prioritātes…"
+msgstr "Mainīt ekrānu prioritātes…"
 
 #: ui/OutputPanel.qml:60
 #, kde-kuit-format
@@ -365,7 +366,7 @@ msgstr "Vienmēr"
 #: ui/OutputPanel.qml:202
 #, kde-format
 msgid "Overscan:"
-msgstr "Manu apgriešanas novērse:"
+msgstr "Pārskenēšana:"
 
 #: ui/OutputPanel.qml:214
 #, kde-format
@@ -381,9 +382,9 @@ msgid ""
 "compensate for part of the content being cut off around the edges.<nl/><nl/"
 ">This is sometimes needed when using a TV as a screen."
 msgstr ""
-"Nosaka, cik lielas tukšas apmales ap attēlu tiek nosūtītas displejam, lai "
-"kompensētu satura apgriešanu ap attēla malām.<nl/><nl/>Šī opcija var būt "
-"noderīga, ja displejam izmantojat televizoru."
+"Nosaka, cik lielas tukšas apmales tiek pievienotas ap displejam nosūtīto "
+"attēlu, lai kompensētu satura apgriešanu gar malām.<nl/><nl/>Šī opcija var "
+"būt noderīga, ja displejam izmantojat televizoru."
 
 #: ui/OutputPanel.qml:225
 #, kde-format
@@ -410,7 +411,7 @@ msgid ""
 msgstr ""
 "Nosaka, vai displejam nosūtītajā signālā ir jāierobežo iespējamo krāsu "
 "vērtību diapazons. Šī opcija jāmaina tikai tad, ja krāsas ekrānā izskatās "
-"neskaidras."
+"izbalējušas."
 
 #: ui/OutputPanel.qml:296
 #, kde-format
@@ -429,26 +430,24 @@ msgstr "Ieslēgt &HDR"
 msgctxt "@info:tooltip"
 msgid ""
 "HDR allows compatible applications to show brighter and more vivid colors."
-msgstr ""
-"HDR ļauj saderīgām programmām izskatīties spilgtākām un ar dzīvīgākām krāsām."
+msgstr "HDR ļauj saderīgām programmām rādīt spilgtākas un dzīvīgākas krāsas."
 
 #: ui/OutputPanel.qml:316
 #, kde-format
 msgctxt "@action:button"
 msgid "Calibrate HDR Brightness…"
-msgstr "Kalibrēt HDR gaišumu…"
+msgstr "Kalibrēt HDR spilgtumu…"
 
 #: ui/OutputPanel.qml:329
 #, kde-format
 msgid "Opens a window to calibrate HDR brightness"
-msgstr "Atver logu HDR gaišuma kalibrēšanai"
+msgstr "Atver logu HDR spilgtuma kalibrēšanai"
 
 #: ui/OutputPanel.qml:334
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "HDR calibration can only be started if all settings are applied."
-msgstr ""
-"HDR kalibrāciju iespējams sākt tikai pēc visu iestatījumu apstiprināšanas."
+msgstr "HDR kalibrāciju var sākt tikai tad, kad visi iestatījumi ir lietoti."
 
 #: ui/OutputPanel.qml:339
 #, kde-format
@@ -460,7 +459,7 @@ msgstr "Krāsu precizitāte:"
 #, kde-format
 msgctxt "@item:inlistbox tradeoff between efficiency and color accuracy"
 msgid "Prefer efficiency"
-msgstr "Dot priekšroku veiktspējai"
+msgstr "Dot priekšroku efektivitātei"
 
 #: ui/OutputPanel.qml:348
 #, kde-format
@@ -476,10 +475,10 @@ msgid ""
 "operations to the display driver and increases the maximum color resolution."
 "<nl/><nl/>Note that this setting can have a large impact on performance."
 msgstr ""
-"Dodot priekšroku krāsu precizitātei, šis iestatījums ierobežo potenciāli "
-"neprecīzu krāsu darbību izlādi uz displeja draiveri un palielina maksimālo "
-"krāsu izšķirtspēju.<nl/><nl/>Ievērojiet, ka šis iestatījums samazinās "
-"sistēmas veiktspēju."
+"Dodot priekšroku krāsu precizitātei, tiek ierobežota potenciāli neprecīza "
+"krāsu operāciju pārnešana uz displeja draiveri un palielināta maksimālā "
+"krāsu izšķirtspēja.<nl/><nl/>Ievērojiet, ka šis iestatījums var stipri "
+"ietekmēt veiktspēju."
 
 #: ui/OutputPanel.qml:366
 #, kde-kuit-format
@@ -489,10 +488,9 @@ msgid ""
 "performance at the cost of color accuracy.<nl/><nl/>Note that changing this "
 "setting can have a large impact on performance."
 msgstr ""
-"Priekšrokas došanas efektivitātei vienkāršo ICC profilu līdz matricai un "
-"formētājam, palielinot veiktspēju uz krāsu precizitātes rēķina.<nl/><nl/"
-">Ievērojiet, ka šī iestatījuma izmainīšana var stipri ietekmēt sistēmas "
-"veiktspēju."
+"Dodot priekšroku efektivitātei, ICC profils tiek vienkāršots līdz matricai "
+"un formētājam, uzlabojot veiktspēju uz krāsu precizitātes rēķina.<nl/><nl/"
+">Ievērojiet, ka šī iestatījuma maiņa var stipri ietekmēt veiktspēju."
 
 #: ui/OutputPanel.qml:373
 #, kde-format
@@ -516,7 +514,7 @@ msgstr "%1 bitiem uz krāsu"
 #, kde-format
 msgctxt "@item:inlistbox color resolution"
 msgid "Automatic (%1 bits per color)"
-msgstr "Automātisku (līdz %1 bitiem uz krātu)"
+msgstr "Automātisku (līdz %1 bitiem uz krāsu)"
 
 #: ui/OutputPanel.qml:419
 #, kde-kuit-format
@@ -528,12 +526,12 @@ msgid ""
 "temporarily reduced to 8 bits to avoid common dock issues.<nl/><nl/>Due to "
 "graphics driver limitations, the actually used resolution cannot be known."
 msgstr ""
-"Ierobežo attēla krāsu izšķirtspēju, kas tiek sūtīta uz displeju. Tas "
-"neietekmē ekrānattēlus un ekrāna ierakstus.<nl/><nl/>Tā kā displejs šobrīd "
-"ir pievienots caur dokstaciju, automātiskā krāsu izšķirtspēja ir uz laiku "
-"samazināta līdz 8 bitiem, lai izvairītos no biežākām dokstacijas darbības "
-"problēmām.<nl/><nl/>Grafikas draivera ierobežojuma dēļ faktiskā izmantotā "
-"izšķirtspēja nav zināma."
+"Ierobežo uz displeju nosūtāmā attēla krāsu izšķirtspēju. Tas neietekmē "
+"ekrānattēlus un ekrāna ierakstus.<nl/><nl/>Tā kā displejs šobrīd ir "
+"pievienots caur dokstaciju, automātiskā krāsu izšķirtspēja ir uz laiku "
+"samazināta līdz 8 bitiem, lai izvairītos no biežāk sastopamām dokstacijas "
+"darbības problēmām.<nl/><nl/>Grafikas draivera ierobežojuma dēļ faktiskā "
+"izmantotā izšķirtspēja nav zināma."
 
 #: ui/OutputPanel.qml:423
 #, kde-kuit-format
@@ -545,11 +543,11 @@ msgid ""
 "<nl/><nl/>Due to graphics driver limitations, the actually used resolution "
 "cannot be known."
 msgstr ""
-"Ierobežo uz displeja nosūtāmā attēla krāsu izšķirtspēju. Šis iestatījums "
+"Ierobežo uz displeju nosūtāmā attēla krāsu izšķirtspēju. Šis iestatījums "
 "neietekmē ekrānattēlus un ekrāna ierakstus.<nl/><nl/>Krāsu izšķirtspējas "
 "samazināšana var būt noderīga, ja saskaraties ar displeja vai grafikas "
-"problēmām.<nl/><nl/>Grafikas draivera ierobežojuma dēļ faktiskā izmantotā "
-"izšķirtspēja nav zināma."
+"draivera problēmām.<nl/><nl/>Grafikas draivera ierobežojuma dēļ faktiskā "
+"izmantotā izšķirtspēja nav zināma."
 
 #: ui/OutputPanel.qml:432
 #, kde-format
@@ -588,13 +586,13 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Brightness:"
-msgstr "Gaišums:"
+msgstr "Spilgtums:"
 
 #: ui/OutputPanel.qml:525
 #, kde-format
 msgctxt "@option:check"
 msgid "Control hardware brightness with DDC/CI"
-msgstr "Pārvaldiet aparatūras gaišumu ar DDC/CI"
+msgstr "Pārvaldīt aparatūras spilgtumu ar DDC/CI"
 
 #: ui/OutputPanel.qml:531
 #, kde-format
@@ -605,7 +603,7 @@ msgid ""
 "hardware buttons and OSD menu."
 msgstr ""
 "DDC/CI ir iespēja, ko atbalsta daudzi monitori. „Plasma“ var to lietot, lai "
-"koriģētu ekrāna gaišumu, izmantojot darbvirsmas vadīklas gluži tāpat, kā "
+"koriģētu ekrāna spilgtumu, izmantojot darbvirsmas vadīklas gluži tāpat, kā "
 "izmantojat pogas vai izvēlni pašā monitorā."
 
 #: ui/OutputPanel.qml:568
@@ -628,9 +626,9 @@ msgid ""
 "adjust the brightness manually, those adjustments will be remembered and "
 "taken into account."
 msgstr ""
-"Automātiski koriģē ekrāna gaišumu, ievērojot apkārtējās vides gaišumu, ko "
-"konstatē ierīces vides gaismas sensors. Ja gaišumu regulējat manuāli, arī "
-"jūsu veiktās korekcijas tiks ņemtas vērā."
+"Automātiski koriģē ekrāna spilgtumu atbilstoši apkārtējās vides "
+"apgaismojumam, ko nosaka ierīces apkārtējās gaismas sensors. Ja spilgtumu "
+"regulējat manuāli, šīs korekcijas tiks atcerētas un ņemtas vērā."
 
 #: ui/OutputPanel.qml:590
 #, kde-format
@@ -642,7 +640,7 @@ msgstr "Asums:"
 #, kde-format
 msgctxt "@label"
 msgid "Extended Dynamic Range:"
-msgstr "Paplašinātais dinamiskais diapazons"
+msgstr "Paplašinātais dinamiskais diapazons:"
 
 #: ui/OutputPanel.qml:629
 #, kde-format
@@ -671,7 +669,7 @@ msgstr "Replika no:"
 #, kde-format
 msgctxt "@label"
 msgid "Screen tearing:"
-msgstr "Attēla plēšana:"
+msgstr "Ekrāna pārraušana:"
 
 #: ui/Panel.qml:76
 #, kde-format
@@ -687,8 +685,8 @@ msgid ""
 "Screen tearing reduces latency with most displays. Note that not all "
 "graphics drivers support this setting."
 msgstr ""
-"Attēla plēšanas atļaušana lielākajā daļā logu samazina gaidīšanas laiku. "
-"Ievērojiet, ka šo iestatījumu neatbalsta visi grafikas draiveri."
+"Ar vairumu displeju ekrāna pārraušana samazina aizturi. Ievērojiet, ka šo "
+"iestatījumu atbalsta ne visi grafikas draiveri."
 
 #: ui/RotationButton.qml:54
 #, kde-format
@@ -708,7 +706,7 @@ msgstr "90° pretēji pulksteņrādītāja virzienam"
 #: ui/RotationButton.qml:67
 #, kde-format
 msgid "No Rotation"
-msgstr "Negriezt"
+msgstr "Bez pagriešanas"
 
 #: ui/ScreenView.qml:53
 #, kde-format
