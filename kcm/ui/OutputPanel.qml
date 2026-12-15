@@ -287,17 +287,16 @@ Kirigami.Form {
         }
 
         // for SDR
-        Kirigami.FormEntry {
+        ColorProfileSelector {
             visible: ((element.capabilities & KScreen.Output.Capability.IccProfile) || (element.capabilities & KScreen.Output.Capability.BuiltInColorProfile)) && !root.hdrActive
-            contentItem: ColorProfileSelector {
-                colorProfileSource: element.colorProfileSource
-                onSourceChanged: element.colorProfileSource = colorProfileSource
 
-                supportsNoProfile: true
-                supportsIccProfile: (element.capabilities & KScreen.Output.Capability.IccProfile)
-                supportsBuiltInProfile: (element.capabilities & KScreen.Output.Capability.BuiltInColorProfile)
-                comboboxWidth: root.comboboxWidth
-            }
+            colorProfileSource: element.colorProfileSource
+            onSourceChanged: element.colorProfileSource = colorProfileSource
+
+            supportsNoProfile: true
+            supportsIccProfile: (element.capabilities & KScreen.Output.Capability.IccProfile)
+            supportsBuiltInProfile: (element.capabilities & KScreen.Output.Capability.BuiltInColorProfile)
+            comboboxWidth: root.comboboxWidth
         }
 
         Kirigami.FormEntry {
@@ -311,17 +310,15 @@ Kirigami.Form {
         }
 
         // for HDR
-        Kirigami.FormEntry {
+        ColorProfileSelector {
             visible: ((element.capabilities & KScreen.Output.Capability.HdrIccProfile) || (element.capabilities & KScreen.Output.Capability.BuiltInColorProfile)) && root.hdrActive
-            contentItem: ColorProfileSelector {
-                colorProfileSource: element.hdrColorProfileSource
-                onSourceChanged: element.hdrColorProfileSource = colorProfileSource
+            colorProfileSource: element.hdrColorProfileSource
+            onSourceChanged: element.hdrColorProfileSource = colorProfileSource
 
-                supportsNoProfile: false
-                supportsIccProfile: (element.capabilities & KScreen.Output.Capability.HdrIccProfile)
-                supportsBuiltInProfile: (element.capabilities & KScreen.Output.Capability.BuiltInColorProfile)
-                comboboxWidth: root.comboboxWidth
-            }
+            supportsNoProfile: false
+            supportsIccProfile: (element.capabilities & KScreen.Output.Capability.HdrIccProfile)
+            supportsBuiltInProfile: (element.capabilities & KScreen.Output.Capability.BuiltInColorProfile)
+            comboboxWidth: root.comboboxWidth
         }
 
         Kirigami.FormEntry {

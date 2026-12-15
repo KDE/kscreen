@@ -12,7 +12,7 @@ import org.kde.kirigami as Kirigami
 
 import org.kde.private.kcm.kscreen as KScreen
 
-RowLayout {
+Kirigami.FormEntry {
     id: selector
 
     required property var colorProfileSource
@@ -24,14 +24,12 @@ RowLayout {
     required property var comboboxWidth
 
     // Set the same limit as the device ComboBox
-    Layout.maximumWidth: Kirigami.Units.gridUnit * 14
-    Kirigami.FormData.label: i18nc("@label:listbox", "Color profile:")
-    Kirigami.FormData.buddyFor: colorProfileCombobox
-    spacing: Kirigami.Units.smallSpacing
+    title: i18nc("@label:listbox", "Color profile:")
 
-    QQC2.ComboBox {
+    contentItem: QQC2.ComboBox {
         id: colorProfileCombobox
         Layout.minimumWidth: comboboxWidth
+        Layout.maximumWidth: Kirigami.Units.gridUnit * 14
         model: [
             {
                 text: i18nc("@item:inlistbox color profile", "None"),
@@ -64,7 +62,8 @@ RowLayout {
             highlighted: colorProfileCombobox.highlightedIndex == index
         }
     }
-    Kirigami.ContextualHelpButton {
+
+    trailingItems: Kirigami.ContextualHelpButton {
         toolTipText: i18nc("@info:tooltip", "Use the color profile built into the screen itself, if present. Note that built-in color profiles are sometimes wrong, and often inaccurate. For optimal color fidelity, calibration using a colorimeter is recommended.")
         visible: colorProfileSource == KScreen.Output.ColorProfileSource.EDID
     }
