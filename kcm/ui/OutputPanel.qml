@@ -28,7 +28,8 @@ Kirigami.Form {
     signal reorder()
 
     Kirigami.FormGroup {
-        title: i18nc("@title:group contains resolution, refresh rate and similar", "General display options")
+        title: i18nc("@title:group contains resolution, refresh rate and similar", "Multi-display options")
+        visible: kcm.multipleScreensAvailable
         Kirigami.FormEntry {
             title: i18nc("@label for a checkbox that says 'Enabled'", "Device:")
             visible: kcm.multipleScreensAvailable
@@ -96,8 +97,10 @@ Kirigami.Form {
                 }
             }
         }
+    }
 
-        Kirigami.FormSeparator { }
+    Kirigami.FormGroup {
+        title: i18nc("@title:group contains resolution, refresh rate and similar", "General display settings")
 
         Kirigami.FormEntry {
             title: i18n("Resolution:")
