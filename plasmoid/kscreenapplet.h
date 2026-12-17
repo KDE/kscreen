@@ -44,7 +44,7 @@ private:
     QString _name;
     QString _icon;
 
-    static QHash<QString, QPair<QString, QString>> s_applicationInfo; // <appname, <pretty name, icon>>
+    static QHash<QString, std::pair<QString, QString>> s_applicationInfo; // <appname, <pretty name, icon>>
 };
 
 class KScreenApplet : public Plasma::Applet

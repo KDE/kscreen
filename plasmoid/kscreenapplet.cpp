@@ -29,7 +29,7 @@ using namespace Qt::Literals;
 
 K_PLUGIN_CLASS_WITH_JSON(KScreenApplet, "metadata.json")
 
-QHash<QString, QPair<QString, QString>> InhibitionInfo::s_applicationInfo;
+QHash<QString, std::pair<QString, QString>> InhibitionInfo::s_applicationInfo;
 
 KScreenApplet::KScreenApplet(QObject *parent, const KPluginMetaData &data, const QVariantList &args)
     : Plasma::Applet(parent, data, args)
@@ -157,7 +157,7 @@ InhibitionInfo::InhibitionInfo(const QString &reason, const QString &name)
             _name = service->name();
             _icon = service->icon();
 
-            s_applicationInfo.insert(name, qMakePair(_name, _icon));
+            s_applicationInfo.insert(name, std::pair(_name, _icon));
         } else {
             _icon = name.section(QLatin1Char('/'), -1).toLower();
             if (!QIcon::hasThemeIcon(_icon)) {
