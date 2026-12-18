@@ -3,13 +3,14 @@
 #
 # Maris Nartiss <maris.kde@gmail.com>, 2019.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 16:04+0000\n"
-"PO-Revision-Date: 2024-02-27 13:46+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -27,7 +28,7 @@ msgstr "Ir ieslēgts prezentācijas režīms"
 #: main.qml:34
 #, kde-format
 msgid "Configure Display Settings…"
-msgstr "Konfigurēt displeja iestatījumus..."
+msgstr "Konfigurēt displeja iestatījumus…"
 
 #: PresentationModeItem.qml:30
 #, kde-format
@@ -78,4 +79,4 @@ msgid ""
 "You can only apply a different screen layout when there is more than one "
 "display device plugged in."
 msgstr ""
-"Ekrānu izkārtojumu var pielietot tikai tad, ja ir vairāk par vienu ekrānu."
+"Ekrānu izkārtojumu var lietot tikai tad, ja ir vairāk par vienu ekrānu."
