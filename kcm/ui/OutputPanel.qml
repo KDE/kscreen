@@ -111,7 +111,7 @@ Kirigami.Form {
                     Layout.fillWidth: true
                     Layout.minimumWidth: root.sliderWidth
                     from: 50
-                    to: 300
+                    to: 400
                     stepSize: 25
                     live: true
                     value: element.scale * 100
@@ -128,7 +128,7 @@ Kirigami.Form {
                     Layout.maximumWidth: root.maxSpinboxWidth
 
                     from: 0.5 * factor
-                    to: 3.0 * factor
+                    to: 4.0 * factor
                     stepSize: factor * 0.05 // 5% steps
                     value: element.scale * factor
                     validator: DoubleValidator {
