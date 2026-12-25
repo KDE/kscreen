@@ -147,7 +147,10 @@ KCM.AbstractKCM {
         }
         function onChanged() {
             invalidConfigMsg.visible = false;
-            errSaveMsg.visible = false;
+            // load() emits changed() before the backend is ready
+            if (kcm.backendReady) {
+                errSaveMsg.visible = false;
+            }
             revertMsg.visible = false;
         }
     }
