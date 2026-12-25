@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 11:28+0000\n"
+"POT-Creation-Date: 2026-12-25 01:07+0000\n"
 "PO-Revision-Date: 2026-05-08 06:24+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -28,7 +28,7 @@ msgstr ""
 msgid "Implementation error"
 msgstr "Napaka implementacije"
 
-#: kcm.cpp:175
+#: kcm.cpp:178
 #, kde-format
 msgid "Outputs changed while trying to apply settings"
 msgstr "Izhodi so bili spremenjeni med poskusom uveljavitve nastavitev"
@@ -181,50 +181,50 @@ msgstr "Dodan je bil novi izhod. Nastavitve so bile ponovno naložene."
 msgid "An output has been removed. Settings have been reloaded."
 msgstr "Odstranjen je bil en izhod. Nastavitve so bile ponovno naložene."
 
-#: ui/main.qml:185
+#: ui/main.qml:188
 #, kde-format
 msgid "No KScreen backend found. Please check your KScreen installation."
 msgstr ""
 "Zaledja KScreen ni mogoče najti. Preverite namestitev programa KScreen."
 
-#: ui/main.qml:194
+#: ui/main.qml:197
 #, kde-format
 msgid "Outputs could not be saved due to error."
 msgstr "Izhodov ni bilo mogoče shraniti zaradi napake."
 
-#: ui/main.qml:211
+#: ui/main.qml:214
 #, kde-format
 msgid "Display configuration reverted."
 msgstr "Nastavitve zaslonov povrnjene."
 
-#: ui/main.qml:225
+#: ui/main.qml:228
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Priorities"
 msgstr "Sprememba prednosti"
 
-#: ui/main.qml:264 ui/main.qml:332
+#: ui/main.qml:267 ui/main.qml:335
 #, kde-format
 msgid "Raise priority"
 msgstr "Dvigni prednost"
 
-#: ui/main.qml:273 ui/main.qml:343
+#: ui/main.qml:276 ui/main.qml:346
 #, kde-format
 msgid "Lower priority"
 msgstr "Spusti prednost"
 
-#: ui/main.qml:326 ui/OutputPanel.qml:54
+#: ui/main.qml:329 ui/OutputPanel.qml:54
 #, kde-format
 msgid "Primary"
 msgstr "Glavni"
 
-#: ui/main.qml:473
+#: ui/main.qml:476
 #, kde-format
 msgctxt "@action:button Shrink the height of a view"
 msgid "Collapse"
 msgstr "Strni"
 
-#: ui/main.qml:474
+#: ui/main.qml:477
 #, kde-format
 msgctxt "@action:button Edit the arrangement of display outputs"
 msgid "Edit Arrangement"

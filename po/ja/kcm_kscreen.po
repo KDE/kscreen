@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_displayconfiguration\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 11:28+0000\n"
+"POT-Creation-Date: 2026-12-25 01:07+0000\n"
 "PO-Revision-Date: 2026-11-11 17:23+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "Implementation error"
 msgstr "実装エラー"
 
-#: kcm.cpp:175
+#: kcm.cpp:178
 #, kde-format
 msgid "Outputs changed while trying to apply settings"
 msgstr "設定の適用中に出力が変更されました"
@@ -176,51 +176,51 @@ msgstr "新しい出力が追加されました。設定が再読み込みされ
 msgid "An output has been removed. Settings have been reloaded."
 msgstr "出力が削除されました。設定が再読み込みされました。"
 
-#: ui/main.qml:185
+#: ui/main.qml:188
 #, kde-format
 msgid "No KScreen backend found. Please check your KScreen installation."
 msgstr ""
 "KScreen バックエンドが見つかりません。KScreen がインストールされていることを"
 "確認してください。"
 
-#: ui/main.qml:194
+#: ui/main.qml:197
 #, kde-format
 msgid "Outputs could not be saved due to error."
 msgstr "エラーが発生したため、出力を保存できませんでした。"
 
-#: ui/main.qml:211
+#: ui/main.qml:214
 #, kde-format
 msgid "Display configuration reverted."
 msgstr "ディスプレイの設定が元に戻されました。"
 
-#: ui/main.qml:225
+#: ui/main.qml:228
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Priorities"
 msgstr "優先度を変更"
 
-#: ui/main.qml:264 ui/main.qml:332
+#: ui/main.qml:267 ui/main.qml:335
 #, kde-format
 msgid "Raise priority"
 msgstr "優先度を上げる"
 
-#: ui/main.qml:273 ui/main.qml:343
+#: ui/main.qml:276 ui/main.qml:346
 #, kde-format
 msgid "Lower priority"
 msgstr "優先度を下げる"
 
-#: ui/main.qml:326 ui/OutputPanel.qml:54
+#: ui/main.qml:329 ui/OutputPanel.qml:54
 #, kde-format
 msgid "Primary"
 msgstr "プライマリ"
 
-#: ui/main.qml:473
+#: ui/main.qml:476
 #, kde-format
 msgctxt "@action:button Shrink the height of a view"
 msgid "Collapse"
 msgstr "折りたたむ"
 
-#: ui/main.qml:474
+#: ui/main.qml:477
 #, kde-format
 msgctxt "@action:button Edit the arrangement of display outputs"
 msgid "Edit Arrangement"

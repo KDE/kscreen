@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 11:28+0000\n"
+"POT-Creation-Date: 2026-12-25 01:07+0000\n"
 "PO-Revision-Date: 2024-01-03 14:34-0600\n"
 "Last-Translator: A S Alam <aalam@punlinux.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 msgid "Implementation error"
 msgstr ""
 
-#: kcm.cpp:175
+#: kcm.cpp:178
 #, kde-format
 msgid "Outputs changed while trying to apply settings"
 msgstr ""
@@ -177,49 +177,49 @@ msgstr "ਨਵੀਂ ਆਉਟਪੁੱਟ ਨੂੰ ਜੋੜਿਆ ਗਿਆ�
 msgid "An output has been removed. Settings have been reloaded."
 msgstr "ਆਉਟਪੁੱਟ ਨੂੰ ਹਟਾਇਆ ਗਿਆ। ਸੈਟਿੰਗਾਂ ਨੂੰ ਮੁੜ-ਲੋਡ ਕੀਤਾ ਜਾ ਚੁੱਕਾ ਹੈ।"
 
-#: ui/main.qml:185
+#: ui/main.qml:188
 #, kde-format
 msgid "No KScreen backend found. Please check your KScreen installation."
 msgstr "ਕੋਈ KScreen ਬੈਕਐਂਡ ਨਹੀਂ ਮਿਲਿਆ। ਆਪਣੀ KScreen ਇੰਸਟਾਲੇਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ।"
 
-#: ui/main.qml:194
+#: ui/main.qml:197
 #, kde-format
 msgid "Outputs could not be saved due to error."
 msgstr "ਗ਼ਲਤੀ ਦੇ ਕਰਕੇ ਆਉਟਪੁੱਟ ਨੂੰ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।"
 
-#: ui/main.qml:211
+#: ui/main.qml:214
 #, kde-format
 msgid "Display configuration reverted."
 msgstr "ਡਿਸਪਲੇਅ ਸੰਰਚਨਾ ਵਾਪਸ ਲਈ ਗਈ ਹੈ।"
 
-#: ui/main.qml:225
+#: ui/main.qml:228
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Priorities"
 msgstr "ਤਰਜੀਹਾਂ ਬਦਲੋ"
 
-#: ui/main.qml:264 ui/main.qml:332
+#: ui/main.qml:267 ui/main.qml:335
 #, kde-format
 msgid "Raise priority"
 msgstr "ਤਰਜੀਹ ਵਧਾਓ"
 
-#: ui/main.qml:273 ui/main.qml:343
+#: ui/main.qml:276 ui/main.qml:346
 #, kde-format
 msgid "Lower priority"
 msgstr "ਤਰਜੀਹ ਘਟਾਓ"
 
-#: ui/main.qml:326 ui/OutputPanel.qml:54
+#: ui/main.qml:329 ui/OutputPanel.qml:54
 #, kde-format
 msgid "Primary"
 msgstr "ਪ੍ਰਾਇਮਰੀ"
 
-#: ui/main.qml:473
+#: ui/main.qml:476
 #, kde-format
 msgctxt "@action:button Shrink the height of a view"
 msgid "Collapse"
 msgstr ""
 
-#: ui/main.qml:474
+#: ui/main.qml:477
 #, fuzzy, kde-format
 #| msgid "Advanced Settings"
 msgctxt "@action:button Edit the arrangement of display outputs"

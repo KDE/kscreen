@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 11:28+0000\n"
+"POT-Creation-Date: 2026-12-25 01:07+0000\n"
 "PO-Revision-Date: 2022-12-18 12:02+0000\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 msgid "Implementation error"
 msgstr ""
 
-#: kcm.cpp:175
+#: kcm.cpp:178
 #, kde-format
 msgid "Outputs changed while trying to apply settings"
 msgstr ""
@@ -171,51 +171,51 @@ msgstr "Foi adicionada uma nova saída. Foi recarregada a configuração."
 msgid "An output has been removed. Settings have been reloaded."
 msgstr "Foi removida uma saída. Foi recarregada a configuração."
 
-#: ui/main.qml:185
+#: ui/main.qml:188
 #, kde-format
 msgid "No KScreen backend found. Please check your KScreen installation."
 msgstr ""
 "Não foi encontrada nenhuma infra-estrutura do KScreen. Verifique por favor a "
 "sua instalação do KScreen."
 
-#: ui/main.qml:194
+#: ui/main.qml:197
 #, kde-format
 msgid "Outputs could not be saved due to error."
 msgstr "Não foi possível gravar as saídas devido a um erro."
 
-#: ui/main.qml:211
+#: ui/main.qml:214
 #, kde-format
 msgid "Display configuration reverted."
 msgstr "A configuração do ecrã foi revertida."
 
-#: ui/main.qml:225
+#: ui/main.qml:228
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Priorities"
 msgstr "Mudar as Prioridades"
 
-#: ui/main.qml:264 ui/main.qml:332
+#: ui/main.qml:267 ui/main.qml:335
 #, kde-format
 msgid "Raise priority"
 msgstr "Aumentar a prioridade"
 
-#: ui/main.qml:273 ui/main.qml:343
+#: ui/main.qml:276 ui/main.qml:346
 #, kde-format
 msgid "Lower priority"
 msgstr "Diminuir a prioridade"
 
-#: ui/main.qml:326 ui/OutputPanel.qml:54
+#: ui/main.qml:329 ui/OutputPanel.qml:54
 #, kde-format
 msgid "Primary"
 msgstr "Primária"
 
-#: ui/main.qml:473
+#: ui/main.qml:476
 #, kde-format
 msgctxt "@action:button Shrink the height of a view"
 msgid "Collapse"
 msgstr ""
 
-#: ui/main.qml:474
+#: ui/main.qml:477
 #, fuzzy, kde-format
 #| msgid "For any display arrangement"
 msgctxt "@action:button Edit the arrangement of display outputs"
