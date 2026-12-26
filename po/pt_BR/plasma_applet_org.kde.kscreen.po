@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 16:04+0000\n"
+"POT-Creation-Date: 2026-12-25 10:23+0000\n"
 "PO-Revision-Date: 2025-11-08 21:10-0300\n"
 "Last-Translator: Guilherme Marçal Silva <guimarcalsilva@gmail.com>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -30,24 +30,24 @@ msgstr "O modo de apresentação está habilitado"
 msgid "Configure Display Settings…"
 msgstr "Configurar opções de exibição…"
 
-#: PresentationModeItem.qml:30
+#: PresentationModeItem.qml:34
 #, kde-format
 msgid "Enable Presentation Mode"
 msgstr "Habilitar modo de apresentação"
 
-#: PresentationModeItem.qml:40
+#: PresentationModeItem.qml:38
 #, kde-format
 msgid "User enabled presentation mode"
 msgstr "Modo de apresentação habilitado pelo usuário"
 
-#: PresentationModeItem.qml:61
+#: PresentationModeItem.qml:49
 #, kde-format
 msgid ""
 "This will prevent your screen and computer from turning off automatically."
 msgstr ""
 "Isto irá prevenir que sua tela ou computador seja desligado automaticamente."
 
-#: PresentationModeItem.qml:75
+#: PresentationModeItem.qml:63
 #, kde-format
 msgctxt "Some Application and n others enforce presentation mode"
 msgid "%2 and %1 other application are enforcing presentation mode."
@@ -55,13 +55,13 @@ msgid_plural "%2 and %1 other applications are enforcing presentation mode."
 msgstr[0] "%2 e %1 outro aplicativo está forçando o modo apresentação."
 msgstr[1] "%2 e %1 outros aplicativos estão forçando o modo apresentação."
 
-#: PresentationModeItem.qml:81
+#: PresentationModeItem.qml:69
 #, kde-format
 msgctxt "Some Application enforce presentation mode"
 msgid "%1 is enforcing presentation mode."
 msgstr "%1 está forçando o modo apresentação."
 
-#: PresentationModeItem.qml:84
+#: PresentationModeItem.qml:72
 #, kde-format
 msgctxt ""
 "Some Application enforce presentation mode: Reason provided by the app"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 16:04+0000\n"
+"POT-Creation-Date: 2026-12-25 10:23+0000\n"
 "PO-Revision-Date: 2022-07-29 09:22+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -31,24 +31,24 @@ msgstr "Aurkezpen modua gaituta dago"
 msgid "Configure Display Settings…"
 msgstr "Konfiguratu bistaratze-ezarpenak..."
 
-#: PresentationModeItem.qml:30
+#: PresentationModeItem.qml:34
 #, kde-format
 msgid "Enable Presentation Mode"
 msgstr "Gaitu aurkezpen modua"
 
-#: PresentationModeItem.qml:40
+#: PresentationModeItem.qml:38
 #, kde-format
 msgid "User enabled presentation mode"
 msgstr "Erabiltzaileak gaitutako aurkezpen modua"
 
-#: PresentationModeItem.qml:61
+#: PresentationModeItem.qml:49
 #, kde-format
 msgid ""
 "This will prevent your screen and computer from turning off automatically."
 msgstr ""
 "Honek saihestuko du zure pantaila eta ordenagailua automatikoki itzaltzea."
 
-#: PresentationModeItem.qml:75
+#: PresentationModeItem.qml:63
 #, kde-format
 msgctxt "Some Application and n others enforce presentation mode"
 msgid "%2 and %1 other application are enforcing presentation mode."
@@ -56,13 +56,13 @@ msgid_plural "%2 and %1 other applications are enforcing presentation mode."
 msgstr[0] "%2 eta beste aplikazio %1 aurkezpen modua behartzen ari dira."
 msgstr[1] "%2 eta beste %1 aplikazio aurkezpen modua behartzen ari dira."
 
-#: PresentationModeItem.qml:81
+#: PresentationModeItem.qml:69
 #, kde-format
 msgctxt "Some Application enforce presentation mode"
 msgid "%1 is enforcing presentation mode."
 msgstr "%1 aurkezpen modua behartzen ari da."
 
-#: PresentationModeItem.qml:84
+#: PresentationModeItem.qml:72
 #, kde-format
 msgctxt ""
 "Some Application enforce presentation mode: Reason provided by the app"

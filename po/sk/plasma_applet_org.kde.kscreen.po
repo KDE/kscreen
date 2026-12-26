@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 16:04+0000\n"
+"POT-Creation-Date: 2026-12-25 10:23+0000\n"
 "PO-Revision-Date: 2022-04-09 20:18+0200\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -26,23 +26,23 @@ msgstr "Prezentačný mód je povolený"
 msgid "Configure Display Settings…"
 msgstr "Zmeniť nastavenia obrazovky..."
 
-#: PresentationModeItem.qml:30
+#: PresentationModeItem.qml:34
 #, kde-format
 msgid "Enable Presentation Mode"
 msgstr "Povoliť prezentačný režim"
 
-#: PresentationModeItem.qml:40
+#: PresentationModeItem.qml:38
 #, kde-format
 msgid "User enabled presentation mode"
 msgstr "Používateľ povolil prezentačný režim"
 
-#: PresentationModeItem.qml:61
+#: PresentationModeItem.qml:49
 #, kde-format
 msgid ""
 "This will prevent your screen and computer from turning off automatically."
 msgstr "Toto zabráni vašej obrazovke a počítaču automaticky sa vypnuť."
 
-#: PresentationModeItem.qml:75
+#: PresentationModeItem.qml:63
 #, kde-format
 msgctxt "Some Application and n others enforce presentation mode"
 msgid "%2 and %1 other application are enforcing presentation mode."
@@ -51,13 +51,13 @@ msgstr[0] "%2 a %1 iná aplikácia si vynucujú režim prezentácie."
 msgstr[1] "%2 a %1 iné aplikácie si vynucujú režim prezentácie."
 msgstr[2] "%2 a %1 iných aplikácií si vynucujú režim prezentácie."
 
-#: PresentationModeItem.qml:81
+#: PresentationModeItem.qml:69
 #, kde-format
 msgctxt "Some Application enforce presentation mode"
 msgid "%1 is enforcing presentation mode."
 msgstr "%1 si vynucuje režim prezentácie."
 
-#: PresentationModeItem.qml:84
+#: PresentationModeItem.qml:72
 #, kde-format
 msgctxt ""
 "Some Application enforce presentation mode: Reason provided by the app"

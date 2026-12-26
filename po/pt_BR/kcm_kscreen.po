@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 11:12+0000\n"
+"POT-Creation-Date: 2026-12-25 01:07+0000\n"
 "PO-Revision-Date: 2026-07-14 08:31-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -27,7 +27,7 @@ msgstr ""
 msgid "Implementation error"
 msgstr "Erro de implementação"
 
-#: kcm.cpp:221
+#: kcm.cpp:224
 #, kde-format
 msgid "Outputs changed while trying to apply settings"
 msgstr "As saídas foram alteradas ao tentar aplicar as configurações"
@@ -179,51 +179,51 @@ msgstr "Uma nova saída foi adicionada. As configurações foram recarregadas."
 msgid "An output has been removed. Settings have been reloaded."
 msgstr "Uma saída foi removida. As configurações foram recarregadas."
 
-#: ui/main.qml:195
+#: ui/main.qml:198
 #, kde-format
 msgid "No KScreen backend found. Please check your KScreen installation."
 msgstr ""
 "Nenhuma infraestrutura do KScreen encontrada. Verifique a instalação do "
 "KScreen."
 
-#: ui/main.qml:204
+#: ui/main.qml:207
 #, kde-format
 msgid "Outputs could not be saved due to error."
 msgstr "As saídas não puderam ser salvas devido a um erro."
 
-#: ui/main.qml:221
+#: ui/main.qml:224
 #, kde-format
 msgid "Display configuration reverted."
 msgstr "Configuração da tela revertida."
 
-#: ui/main.qml:235
+#: ui/main.qml:238
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Priorities"
 msgstr "Alterar prioridades"
 
-#: ui/main.qml:274 ui/main.qml:342
+#: ui/main.qml:277 ui/main.qml:345
 #, kde-format
 msgid "Raise priority"
 msgstr "Aumentar prioridade"
 
-#: ui/main.qml:283 ui/main.qml:353
+#: ui/main.qml:286 ui/main.qml:356
 #, kde-format
 msgid "Lower priority"
 msgstr "Diminuir prioridade"
 
-#: ui/main.qml:336 ui/OutputPanel.qml:54
+#: ui/main.qml:339 ui/OutputPanel.qml:54
 #, kde-format
 msgid "Primary"
 msgstr "Primário"
 
-#: ui/main.qml:483
+#: ui/main.qml:486
 #, kde-format
 msgctxt "@action:button Shrink the height of a view"
 msgid "Collapse"
 msgstr "Recolher"
 
-#: ui/main.qml:484
+#: ui/main.qml:487
 #, kde-format
 msgctxt "@action:button Edit the arrangement of display outputs"
 msgid "Edit Arrangement"

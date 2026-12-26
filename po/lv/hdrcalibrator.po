@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-25 00:46+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -97,18 +97,18 @@ msgstr ""
 #: Main.qml:439
 #, kde-format
 msgid "Maximum luminance: %1cd/m²"
-msgstr "Maksimālais spilgtums: %1 cd/m²"
+msgstr "Maksimālais spožums: %1 cd/m²"
 
 #: Main.qml:460
 #, kde-format
 msgid "Reference luminance / paper white: %1cd/m²"
-msgstr "Atsauces spilgtums / papīra baltums: %1 cd/m²"
+msgstr "Atsauces spožums / papīra baltums: %1 cd/m²"
 
 #: Main.qml:471
 #, kde-format
 msgctxt "@action:checkbox"
 msgid "Assume Windows HDR applications are calibrated for this screen"
-msgstr "Pieņemt, ka „Windows“ HDR lietojumprogrammas ir kalibrētas šim ekrānam"
+msgstr "Pieņemt, ka „Windows“ HDR lietotnes ir kalibrētas šim ekrānam"
 
 #: Main.qml:483
 #, kde-format
@@ -129,14 +129,11 @@ msgid ""
 "this system wide configuration conflicts with. If this option is set, their "
 "calibration settings will work as expected on this specific display."
 msgstr ""
-"Daudzām „Windows“ programmām ir savi kalibrācijas iestatījumi, kas konfliktē "
+"Daudzām „Windows“ lietotnēm ir savi kalibrācijas iestatījumi, kas konfliktē "
 "ar šo sistēmas mēroga konfigurāciju. Ja šī opcija ir ieslēgta, to "
 "kalibrācijas iestatījumi šajā displejā darbosies, kā paredzēts."
 
 #, fuzzy
-#~| msgid ""
-#~| "To determine the maximum brightness of the screen, adjust the slider "
-#~| "until the logo is barely visible"
 #~ msgid ""
 #~ "To determine the maximum average brightness of the screen, adjust the "
 #~ "slider until the logo is barely visible"
