@@ -26,7 +26,7 @@ msgstr "Barça ekranlardan foydalaniş"
 msgid "Only use external screen"
 msgid_plural "Only use external screens"
 msgstr[0] "Faqat taşqi ekrandan foydalaniş"
-msgstr[1] "Faqat taşqi ekrandan foydalaniş"
+msgstr[1] "Faqat taşqi ekranlardan foydalaniş"
 
 #: osdaction.cpp:38
 #, kde-format

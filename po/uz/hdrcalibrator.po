@@ -101,7 +101,7 @@ msgstr "Maksimal yorqinlik: %1cd/m²"
 #: Main.qml:460
 #, kde-format
 msgid "Reference luminance / paper white: %1cd/m²"
-msgstr "Maʼlumot yorqinligi / qoğoz oqi: %1cd/m²"
+msgstr "Tayanch yorqinlik / qoğoz oqi: %1cd/m²"
 
 #: Main.qml:471
 #, kde-format

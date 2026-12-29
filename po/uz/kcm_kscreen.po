@@ -381,7 +381,7 @@ msgid ""
 ">This is sometimes needed when using a TV as a screen."
 msgstr ""
 "Çekkalardagi kontent kesilib ketişining örnini qoplaş uçun ekranga "
-"yuboriladigan rasm atrofiga qança boş joy qoyilişini belgilaydi.<nl/><nl/>Bu "
+"yuboriladigan rasm atrofiga qança böş joy qöyilişini belgilaydi.<nl/><nl/>Bu "
 "baʼzan televizordan ekran sifatida foydalanganda kerak böladi."
 
 #: ui/OutputPanel.qml:225
