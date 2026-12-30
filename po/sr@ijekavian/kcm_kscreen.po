@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_displayconfiguration\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:07+0000\n"
+"POT-Creation-Date: 2026-12-29 14:36+0000\n"
 "PO-Revision-Date: 2026-10-02 11:27+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -56,31 +56,31 @@ msgstr "пресликава га други излаз"
 msgid "None"
 msgstr "ништа"
 
-#: ui/ColorProfileSelector.qml:28
+#: ui/ColorProfileSelector.qml:27
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Color profile:"
 msgstr "Профил боја:"
 
-#: ui/ColorProfileSelector.qml:37
+#: ui/ColorProfileSelector.qml:35
 #, kde-format
 msgctxt "@item:inlistbox color profile"
 msgid "None"
 msgstr "ништа"
 
-#: ui/ColorProfileSelector.qml:42
+#: ui/ColorProfileSelector.qml:40
 #, kde-format
 msgctxt "@item:inlistbox color profile"
 msgid "ICC profile"
 msgstr "профил ИЦЦ"
 
-#: ui/ColorProfileSelector.qml:47
+#: ui/ColorProfileSelector.qml:45
 #, kde-format
 msgctxt "@item:inlistbox color profile"
 msgid "Built-in"
 msgstr "уграђени"
 
-#: ui/ColorProfileSelector.qml:68
+#: ui/ColorProfileSelector.qml:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -207,7 +207,7 @@ msgstr "Повећај приоритет"
 msgid "Lower priority"
 msgstr "Смањи приоритет"
 
-#: ui/main.qml:339 ui/OutputPanel.qml:54
+#: ui/main.qml:339 ui/OutputPanel.qml:56
 #, kde-format
 msgid "Primary"
 msgstr "Примарни"
@@ -223,27 +223,6 @@ msgstr "Сажми"
 msgctxt "@action:button Edit the arrangement of display outputs"
 msgid "Edit Arrangement"
 msgstr "Уреди распоред"
-
-#: ui/Orientation.qml:14
-#, kde-format
-msgid "Orientation:"
-msgstr "Оријентација:"
-
-# >> @item:inlistbox Refresh rate:
-#: ui/Orientation.qml:27 ui/OutputPanel.qml:190 ui/OutputPanel.qml:231
-#, kde-format
-msgid "Automatic"
-msgstr "аутоматски"
-
-#: ui/Orientation.qml:42
-#, kde-format
-msgid "Only when in tablet mode"
-msgstr "Само у режиму таблета"
-
-#: ui/Orientation.qml:58
-#, kde-format
-msgid "Manual"
-msgstr "ручно"
 
 #: ui/Output.qml:21
 #, kde-format
@@ -267,24 +246,30 @@ msgstr "%1, %2"
 msgid "Replicas"
 msgstr "Пресликани излази"
 
-#: ui/OutputPanel.qml:32
+#: ui/OutputPanel.qml:31
+#, kde-format
+msgctxt "@title:group contains resolution, refresh rate and similar"
+msgid "Multi-display options"
+msgstr ""
+
+#: ui/OutputPanel.qml:34
 #, kde-format
 msgctxt "@label for a checkbox that says 'Enabled'"
 msgid "Device:"
 msgstr "Уређај:"
 
 # >> @item
-#: ui/OutputPanel.qml:35
+#: ui/OutputPanel.qml:37
 #, kde-format
 msgid "Enabled"
 msgstr "укључен"
 
-#: ui/OutputPanel.qml:47
+#: ui/OutputPanel.qml:49
 #, kde-format
 msgid "Change Screen Priorities…"
 msgstr "Измијени приоритете екрана…"
 
-#: ui/OutputPanel.qml:60
+#: ui/OutputPanel.qml:63
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -298,82 +283,78 @@ msgstr ""
 "одреде на ком ће се екрану појавити.<nl/><nl/>Нема утицаја на то на ком "
 "екрану се појављују обавјештења или други прозори."
 
-#: ui/OutputPanel.qml:66
+#: ui/OutputPanel.qml:68
+#, kde-format
+msgid "Replica of:"
+msgstr "Пресликава:"
+
+#: ui/OutputPanel.qml:103
+#, kde-format
+msgctxt "@title:group contains resolution, refresh rate and similar"
+msgid "General display settings"
+msgstr ""
+
+#: ui/OutputPanel.qml:106
 #, kde-format
 msgid "Resolution:"
 msgstr "Резолуција:"
 
-#: ui/OutputPanel.qml:91
+#: ui/OutputPanel.qml:131
 #, kde-format
 msgctxt "@info"
 msgid "“%1” is the only resolution supported by this display."
 msgstr "„%1“ је једина резолуција коју овај екран подржава."
 
-#: ui/OutputPanel.qml:96
+#: ui/OutputPanel.qml:136
 #, kde-format
 msgid "Scale:"
 msgstr "Размјера:"
 
-#: ui/OutputPanel.qml:108
+#: ui/OutputPanel.qml:148
 #, kde-format
 msgctxt "@info accessible description of slider value"
 msgid "in percent of regular scale"
 msgstr "у процентима од уобичајене размјере"
 
-#: ui/OutputPanel.qml:139
+#: ui/OutputPanel.qml:179
 #, kde-format
 msgctxt "Global scale factor expressed in percentage form"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/OutputPanel.qml:154
-#, kde-format
-msgid "Refresh rate:"
-msgstr "Освјежавање:"
-
-#: ui/OutputPanel.qml:178
-#, kde-format
-msgctxt "@info"
-msgid "“%1” is the only refresh rate supported by this display."
-msgstr "„%1“ је једина учестаност освјежавања коју овај екран подржава."
-
-#: ui/OutputPanel.qml:179
-#, kde-format
-msgctxt "@info"
-msgid ""
-"“%1” is the only refresh rate supported by this display at the current "
-"resolution."
-msgstr ""
-"„%1“ је једина учестаност освјежавања коју овај екран подржава при тренутној "
-"резолуцији."
-
-#: ui/OutputPanel.qml:184
-#, kde-format
-msgid "Adaptive sync:"
-msgstr "Прилагодљива синхронизација:"
-
-#: ui/OutputPanel.qml:189
-#, kde-format
-msgid "Never"
-msgstr "никад"
-
 #: ui/OutputPanel.qml:191
 #, kde-format
-msgid "Always"
-msgstr "увијек"
+msgid "Orientation:"
+msgstr "Оријентација:"
 
-#: ui/OutputPanel.qml:202
+# >> @item:inlistbox Refresh rate:
+#: ui/OutputPanel.qml:195 ui/OutputPanel.qml:326 ui/OutputPanel.qml:347
+#, kde-format
+msgid "Automatic"
+msgstr "аутоматски"
+
+#: ui/OutputPanel.qml:215
+#, kde-format
+msgid "Only when in tablet mode"
+msgstr "Само у режиму таблета"
+
+#: ui/OutputPanel.qml:232
+#, kde-format
+msgid "Manual"
+msgstr "ручно"
+
+#: ui/OutputPanel.qml:265
 #, kde-format
 msgid "Overscan:"
 msgstr "Надскенирање:"
 
-#: ui/OutputPanel.qml:214
+#: ui/OutputPanel.qml:277
 #, kde-format
 msgctxt "Overscan expressed in percentage form"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/OutputPanel.qml:220
+#: ui/OutputPanel.qml:283
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -385,22 +366,64 @@ msgstr ""
 "се надокнадило исијецање дијела садржаја уз ивице.<nl/><nl/>Ово је понекад "
 "потребно када се ТВ користи као екран."
 
-#: ui/OutputPanel.qml:225
+#: ui/OutputPanel.qml:290
+#, kde-format
+msgid "Refresh rate:"
+msgstr "Освјежавање:"
+
+#: ui/OutputPanel.qml:314
+#, kde-format
+msgctxt "@info"
+msgid "“%1” is the only refresh rate supported by this display."
+msgstr "„%1“ је једина учестаност освјежавања коју овај екран подржава."
+
+#: ui/OutputPanel.qml:315
+#, kde-format
+msgctxt "@info"
+msgid ""
+"“%1” is the only refresh rate supported by this display at the current "
+"resolution."
+msgstr ""
+"„%1“ је једина учестаност освјежавања коју овај екран подржава при тренутној "
+"резолуцији."
+
+#: ui/OutputPanel.qml:320
+#, kde-format
+msgid "Adaptive sync:"
+msgstr "Прилагодљива синхронизација:"
+
+#: ui/OutputPanel.qml:325
+#, kde-format
+msgid "Never"
+msgstr "никад"
+
+#: ui/OutputPanel.qml:327
+#, kde-format
+msgid "Always"
+msgstr "увијек"
+
+#: ui/OutputPanel.qml:339
+#, kde-format
+msgctxt "@title:group"
+msgid "Color and brightness"
+msgstr ""
+
+#: ui/OutputPanel.qml:341
 #, kde-format
 msgid "RGB range:"
 msgstr "РГБ опсег:"
 
-#: ui/OutputPanel.qml:232
+#: ui/OutputPanel.qml:348
 #, kde-format
 msgid "Full"
 msgstr "пун"
 
-#: ui/OutputPanel.qml:233
+#: ui/OutputPanel.qml:349
 #, kde-format
 msgid "Limited"
 msgstr "ограничен"
 
-#: ui/OutputPanel.qml:243
+#: ui/OutputPanel.qml:359
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -411,20 +434,20 @@ msgstr ""
 "Одређује да ли опсег могућих вриједности боја треба ограничити за екран. Ово "
 "треба мијењати само ако боје на екрану изгледају испрано."
 
-#: ui/OutputPanel.qml:296
+#: ui/OutputPanel.qml:409
 #, kde-format
 msgctxt "@label"
 msgid "High Dynamic Range:"
 msgstr "Висок динамички опсег:"
 
 # >> @item
-#: ui/OutputPanel.qml:302
+#: ui/OutputPanel.qml:415
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable &HDR"
 msgstr "&Укључи ХДР"
 
-#: ui/OutputPanel.qml:308
+#: ui/OutputPanel.qml:421
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -432,43 +455,43 @@ msgid ""
 msgstr ""
 "ХДР омогућава сагласним програмима да приказују свјетлије и живље боје."
 
-#: ui/OutputPanel.qml:316
+#: ui/OutputPanel.qml:429
 #, kde-format
 msgctxt "@action:button"
 msgid "Calibrate HDR Brightness…"
 msgstr "Калибриши ХДР освјетљај…"
 
-#: ui/OutputPanel.qml:329
+#: ui/OutputPanel.qml:442
 #, kde-format
 msgid "Opens a window to calibrate HDR brightness"
 msgstr "Отвара прозор за калибрисање ХДР освјетљаја"
 
-#: ui/OutputPanel.qml:334
+#: ui/OutputPanel.qml:447
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "HDR calibration can only be started if all settings are applied."
 msgstr ""
 "ХДР калибрација може да се покрене само ако су све поставке примијењене."
 
-#: ui/OutputPanel.qml:339
+#: ui/OutputPanel.qml:452
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Color accuracy:"
 msgstr "Тачност боја:"
 
-#: ui/OutputPanel.qml:347
+#: ui/OutputPanel.qml:460
 #, kde-format
 msgctxt "@item:inlistbox tradeoff between efficiency and color accuracy"
 msgid "Prefer efficiency"
 msgstr "предност ефикасности"
 
-#: ui/OutputPanel.qml:348
+#: ui/OutputPanel.qml:461
 #, kde-format
 msgctxt "@item:inlistbox tradeoff between efficiency and color accuracy"
 msgid "Prefer color accuracy"
 msgstr "предност тачности боја"
 
-#: ui/OutputPanel.qml:360
+#: ui/OutputPanel.qml:473
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -481,7 +504,7 @@ msgstr ""
 "резолуцију боја.<nl/><nl/>Имајте у виду да ова поставка може знатно да утиче "
 "на перформансе."
 
-#: ui/OutputPanel.qml:366
+#: ui/OutputPanel.qml:479
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -493,31 +516,31 @@ msgstr ""
 "што побољшава перформансе на уштрб тачности боја.<nl/><nl/>Имајте у виду да "
 "измјена ове поставке може знатно да утиче на перформансе."
 
-#: ui/OutputPanel.qml:373
+#: ui/OutputPanel.qml:486
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Limit color resolution to:"
 msgstr "Ограничи резолуцију боја на:"
 
-#: ui/OutputPanel.qml:393
+#: ui/OutputPanel.qml:506
 #, kde-format
 msgctxt "@item:inlistbox color resolution"
 msgid "Automatic  (%1 bits per color)"
 msgstr "аутоматски  (%1 бита по боји)"
 
-#: ui/OutputPanel.qml:395 ui/OutputPanel.qml:408
+#: ui/OutputPanel.qml:508 ui/OutputPanel.qml:521
 #, kde-format
 msgctxt "@item:inlistbox color resolution"
 msgid "%1 bits per color"
 msgstr "%1 бита по боји"
 
-#: ui/OutputPanel.qml:406
+#: ui/OutputPanel.qml:519
 #, kde-format
 msgctxt "@item:inlistbox color resolution"
 msgid "Automatic (%1 bits per color)"
 msgstr "аутоматски (%1 бита по боји)"
 
-#: ui/OutputPanel.qml:419
+#: ui/OutputPanel.qml:532
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -534,7 +557,7 @@ msgstr ""
 "ограничења графичких драјвера, стварно коришћена резолуција не може да се "
 "сазна."
 
-#: ui/OutputPanel.qml:423
+#: ui/OutputPanel.qml:536
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -550,31 +573,31 @@ msgstr ""
 ">Због ограничења графичких драјвера, стварно коришћена резолуција не може да "
 "се сазна."
 
-#: ui/OutputPanel.qml:432
+#: ui/OutputPanel.qml:545
 #, kde-format
 msgctxt "@label"
 msgid "sRGB color intensity:"
 msgstr "Интензитет sRGB боја:"
 
-#: ui/OutputPanel.qml:469
+#: ui/OutputPanel.qml:582
 #, kde-format
 msgctxt "Color intensity factor expressed in percentage form"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/OutputPanel.qml:478
+#: ui/OutputPanel.qml:591
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Increases the intensity of sRGB content on the screen."
 msgstr "Повећава интензитет sRGB садржаја на екрану."
 
-#: ui/OutputPanel.qml:483
+#: ui/OutputPanel.qml:598
 #, kde-format
 msgctxt "@label"
 msgid "Adaptive Backlight Modulation:"
 msgstr "Прилагодљива модулација позадинског освјетљења:"
 
-#: ui/OutputPanel.qml:513
+#: ui/OutputPanel.qml:628
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -583,19 +606,19 @@ msgstr ""
 "Прилагодљива модулација позадинског освјетљења смањује потрошњу енергије на "
 "уштрб тачности боја"
 
-#: ui/OutputPanel.qml:519
+#: ui/OutputPanel.qml:634
 #, kde-format
 msgctxt "@label"
 msgid "Brightness:"
 msgstr "Освјетљај:"
 
-#: ui/OutputPanel.qml:525
+#: ui/OutputPanel.qml:640
 #, kde-format
 msgctxt "@option:check"
 msgid "Control hardware brightness with DDC/CI"
 msgstr "Управљај хардверским освјетљајем преко DDC/CI"
 
-#: ui/OutputPanel.qml:531
+#: ui/OutputPanel.qml:646
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -607,18 +630,18 @@ msgstr ""
 "користи за подешавање освјетљаја екрана контролама површи, као да користите "
 "хардверске тастере и екрански мени самог монитора."
 
-#: ui/OutputPanel.qml:568
+#: ui/OutputPanel.qml:683
 #, kde-format
 msgctxt "Brightness expressed in percentage form"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/OutputPanel.qml:579
+#: ui/OutputPanel.qml:694
 #, kde-format
 msgid "Automatically adapt to environment"
 msgstr "Аутоматски прилагоди окружењу"
 
-#: ui/OutputPanel.qml:584
+#: ui/OutputPanel.qml:699
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -631,26 +654,26 @@ msgstr ""
 "мјери сензор амбијенталне свјетлости уређаја. Ако ручно подесите освјетљај, "
 "та подешавања ће бити запамћена и узета у обзир."
 
-#: ui/OutputPanel.qml:590
+#: ui/OutputPanel.qml:705
 #, kde-format
 msgctxt "@label"
 msgid "Sharpness:"
 msgstr "Оштрина:"
 
-#: ui/OutputPanel.qml:623
+#: ui/OutputPanel.qml:738
 #, kde-format
 msgctxt "@label"
 msgid "Extended Dynamic Range:"
 msgstr "Проширени динамички опсег:"
 
 # >> @item
-#: ui/OutputPanel.qml:629
+#: ui/OutputPanel.qml:744
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable EDR"
 msgstr "Укључи ЕДР"
 
-#: ui/OutputPanel.qml:635
+#: ui/OutputPanel.qml:750
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -662,25 +685,26 @@ msgstr ""
 "позадинског освјетљења.<nl/><nl/>Имајте у виду да ово повећава потрошњу "
 "батерије током гледања ХДР садржаја."
 
-#: ui/OutputPanel.qml:640
+#: ui/Panel.qml:67
 #, kde-format
-msgid "Replica of:"
-msgstr "Пресликава:"
+msgctxt "@title:group device-independent setting, currently only tearing"
+msgid "Global settings"
+msgstr ""
 
-#: ui/Panel.qml:74
+#: ui/Panel.qml:70
 #, kde-format
 msgctxt "@label"
 msgid "Screen tearing:"
 msgstr "Цијепање слике:"
 
-#: ui/Panel.qml:76
+#: ui/Panel.qml:72
 #, kde-format
 msgctxt ""
 "@option:check The thing being allowed in fullscreen windows is screen tearing"
 msgid "Allow in fullscreen windows"
 msgstr "Дозволи у прозорима преко цијелог екрана"
 
-#: ui/Panel.qml:81
+#: ui/Panel.qml:77
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""

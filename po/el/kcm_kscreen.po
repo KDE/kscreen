@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:07+0000\n"
+"POT-Creation-Date: 2026-12-29 14:36+0000\n"
 "PO-Revision-Date: 2021-11-06 11:19+0200\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -57,33 +57,33 @@ msgstr "Αντιγράφτηκε από άλλη έξοδο"
 msgid "None"
 msgstr "Κανένα"
 
-#: ui/ColorProfileSelector.qml:28
+#: ui/ColorProfileSelector.qml:27
 #, fuzzy, kde-format
 #| msgid "Active profile"
 msgctxt "@label:listbox"
 msgid "Color profile:"
 msgstr "Ενεργό προφίλ"
 
-#: ui/ColorProfileSelector.qml:37
+#: ui/ColorProfileSelector.qml:35
 #, kde-format
 msgctxt "@item:inlistbox color profile"
 msgid "None"
 msgstr "Κανένα"
 
-#: ui/ColorProfileSelector.qml:42
+#: ui/ColorProfileSelector.qml:40
 #, fuzzy, kde-format
 #| msgid "Active profile"
 msgctxt "@item:inlistbox color profile"
 msgid "ICC profile"
 msgstr "Ενεργό προφίλ"
 
-#: ui/ColorProfileSelector.qml:47
+#: ui/ColorProfileSelector.qml:45
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox color profile"
 msgid "Built-in"
 msgstr "Ενσωματωμένο"
 
-#: ui/ColorProfileSelector.qml:68
+#: ui/ColorProfileSelector.qml:67
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -213,7 +213,7 @@ msgstr "Αύξηση προτεραιότητας"
 msgid "Lower priority"
 msgstr "Μείωση προτεραιότητας"
 
-#: ui/main.qml:339 ui/OutputPanel.qml:54
+#: ui/main.qml:339 ui/OutputPanel.qml:56
 #, kde-format
 msgid "Primary"
 msgstr "Κύρια"
@@ -230,26 +230,6 @@ msgstr "Σύμπτυξη"
 msgctxt "@action:button Edit the arrangement of display outputs"
 msgid "Edit Arrangement"
 msgstr "Ρυθμίσεις για προχωρημένους"
-
-#: ui/Orientation.qml:14
-#, kde-format
-msgid "Orientation:"
-msgstr "Προσανατολισμός:"
-
-#: ui/Orientation.qml:27 ui/OutputPanel.qml:190 ui/OutputPanel.qml:231
-#, kde-format
-msgid "Automatic"
-msgstr "Αυτόματα"
-
-#: ui/Orientation.qml:42
-#, kde-format
-msgid "Only when in tablet mode"
-msgstr "Μόνο σε λειτουργία πινακίου"
-
-#: ui/Orientation.qml:58
-#, kde-format
-msgid "Manual"
-msgstr "Χειροκίνητα"
 
 #: ui/Output.qml:21
 #, fuzzy, kde-format
@@ -273,24 +253,30 @@ msgstr "%1, %2"
 msgid "Replicas"
 msgstr "Αντίγραφα"
 
-#: ui/OutputPanel.qml:32
+#: ui/OutputPanel.qml:31
+#, kde-format
+msgctxt "@title:group contains resolution, refresh rate and similar"
+msgid "Multi-display options"
+msgstr ""
+
+#: ui/OutputPanel.qml:34
 #, fuzzy, kde-format
 #| msgid "Device:"
 msgctxt "@label for a checkbox that says 'Enabled'"
 msgid "Device:"
 msgstr "Συσκευή:"
 
-#: ui/OutputPanel.qml:35
+#: ui/OutputPanel.qml:37
 #, kde-format
 msgid "Enabled"
 msgstr "Ενεργοποιημένη"
 
-#: ui/OutputPanel.qml:47
+#: ui/OutputPanel.qml:49
 #, fuzzy, kde-format
 msgid "Change Screen Priorities…"
 msgstr "Αλλαγή προτεραιοτήτων οθονών…"
 
-#: ui/OutputPanel.qml:60
+#: ui/OutputPanel.qml:63
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -304,83 +290,78 @@ msgstr ""
 "αυτή τη ρύθμιση για να επιλέξουν σε ποια οθόνη θα εμφανιστούν.<nl/><nl/>Δεν "
 "επηρεάζει σε ποια οθόνη εμφανίζονται οι ειδοποιήσεις ή τα άλλα παράθυρα."
 
-#: ui/OutputPanel.qml:66
+#: ui/OutputPanel.qml:68
+#, kde-format
+msgid "Replica of:"
+msgstr "Αντίγραφο της:"
+
+#: ui/OutputPanel.qml:103
+#, kde-format
+msgctxt "@title:group contains resolution, refresh rate and similar"
+msgid "General display settings"
+msgstr ""
+
+#: ui/OutputPanel.qml:106
 #, kde-format
 msgid "Resolution:"
 msgstr "Ανάλυση:"
 
-#: ui/OutputPanel.qml:91
+#: ui/OutputPanel.qml:131
 #, fuzzy, kde-format
 #| msgid "\"%1\" is the only refresh rate supported by this display."
 msgctxt "@info"
 msgid "“%1” is the only resolution supported by this display."
 msgstr "«%1» είναι ο μόνος ρυθμός ανανέωσης που υποστηρίζει η οθόνη."
 
-#: ui/OutputPanel.qml:96
+#: ui/OutputPanel.qml:136
 #, kde-format
 msgid "Scale:"
 msgstr "Κλίμακα:"
 
-#: ui/OutputPanel.qml:108
+#: ui/OutputPanel.qml:148
 #, fuzzy, kde-format
 msgctxt "@info accessible description of slider value"
 msgid "in percent of regular scale"
 msgstr "σε ποσοστό της κανονικής κλίμακας"
 
-#: ui/OutputPanel.qml:139
+#: ui/OutputPanel.qml:179
 #, kde-format
 msgctxt "Global scale factor expressed in percentage form"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/OutputPanel.qml:154
-#, kde-format
-msgid "Refresh rate:"
-msgstr "Ρυθμός ανανέωσης:"
-
-#: ui/OutputPanel.qml:178
-#, fuzzy, kde-format
-#| msgid "\"%1\" is the only refresh rate supported by this display."
-msgctxt "@info"
-msgid "“%1” is the only refresh rate supported by this display."
-msgstr "«%1» είναι ο μόνος ρυθμός ανανέωσης που υποστηρίζει η οθόνη."
-
-#: ui/OutputPanel.qml:179
-#, fuzzy, kde-format
-#| msgid "\"%1\" is the only refresh rate supported by this display."
-msgctxt "@info"
-msgid ""
-"“%1” is the only refresh rate supported by this display at the current "
-"resolution."
-msgstr "«%1» είναι ο μόνος ρυθμός ανανέωσης που υποστηρίζει η οθόνη."
-
-#: ui/OutputPanel.qml:184
-#, kde-format
-msgid "Adaptive sync:"
-msgstr "Προσαρμοσμένος συγχρονισμός:"
-
-#: ui/OutputPanel.qml:189
-#, kde-format
-msgid "Never"
-msgstr "Ποτέ"
-
 #: ui/OutputPanel.qml:191
 #, kde-format
-msgid "Always"
-msgstr "Πάντα"
+msgid "Orientation:"
+msgstr "Προσανατολισμός:"
 
-#: ui/OutputPanel.qml:202
+#: ui/OutputPanel.qml:195 ui/OutputPanel.qml:326 ui/OutputPanel.qml:347
+#, kde-format
+msgid "Automatic"
+msgstr "Αυτόματα"
+
+#: ui/OutputPanel.qml:215
+#, kde-format
+msgid "Only when in tablet mode"
+msgstr "Μόνο σε λειτουργία πινακίου"
+
+#: ui/OutputPanel.qml:232
+#, kde-format
+msgid "Manual"
+msgstr "Χειροκίνητα"
+
+#: ui/OutputPanel.qml:265
 #, kde-format
 msgid "Overscan:"
 msgstr "Διαδοχική σάρωση:"
 
-#: ui/OutputPanel.qml:214
+#: ui/OutputPanel.qml:277
 #, kde-format
 msgctxt "Overscan expressed in percentage form"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/OutputPanel.qml:220
+#: ui/OutputPanel.qml:283
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -392,22 +373,64 @@ msgstr ""
 "οθόνη, για να αντισταθμιστεί η αποκοπή περιεχομένου στις άκρες.<nl/><nl/"
 ">Αυτό χρειάζεται μερικές φορές όταν χρησιμοποιείτε τηλεόραση ως οθόνη."
 
-#: ui/OutputPanel.qml:225
+#: ui/OutputPanel.qml:290
+#, kde-format
+msgid "Refresh rate:"
+msgstr "Ρυθμός ανανέωσης:"
+
+#: ui/OutputPanel.qml:314
+#, fuzzy, kde-format
+#| msgid "\"%1\" is the only refresh rate supported by this display."
+msgctxt "@info"
+msgid "“%1” is the only refresh rate supported by this display."
+msgstr "«%1» είναι ο μόνος ρυθμός ανανέωσης που υποστηρίζει η οθόνη."
+
+#: ui/OutputPanel.qml:315
+#, fuzzy, kde-format
+#| msgid "\"%1\" is the only refresh rate supported by this display."
+msgctxt "@info"
+msgid ""
+"“%1” is the only refresh rate supported by this display at the current "
+"resolution."
+msgstr "«%1» είναι ο μόνος ρυθμός ανανέωσης που υποστηρίζει η οθόνη."
+
+#: ui/OutputPanel.qml:320
+#, kde-format
+msgid "Adaptive sync:"
+msgstr "Προσαρμοσμένος συγχρονισμός:"
+
+#: ui/OutputPanel.qml:325
+#, kde-format
+msgid "Never"
+msgstr "Ποτέ"
+
+#: ui/OutputPanel.qml:327
+#, kde-format
+msgid "Always"
+msgstr "Πάντα"
+
+#: ui/OutputPanel.qml:339
+#, kde-format
+msgctxt "@title:group"
+msgid "Color and brightness"
+msgstr ""
+
+#: ui/OutputPanel.qml:341
 #, kde-format
 msgid "RGB range:"
 msgstr "RGB εύρος:"
 
-#: ui/OutputPanel.qml:232
+#: ui/OutputPanel.qml:348
 #, kde-format
 msgid "Full"
 msgstr "Πλήρες"
 
-#: ui/OutputPanel.qml:233
+#: ui/OutputPanel.qml:349
 #, kde-format
 msgid "Limited"
 msgstr "Περιορισμένο"
 
-#: ui/OutputPanel.qml:243
+#: ui/OutputPanel.qml:359
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -418,20 +441,20 @@ msgstr ""
 "Καθορίζει αν πρέπει να περιοριστεί το εύρος των τιμών χρώματος για την "
 "οθόνη. Αλλάξτε το μόνο αν τα χρώματα στην οθόνη φαίνονται ξεθωριασμένα."
 
-#: ui/OutputPanel.qml:296
+#: ui/OutputPanel.qml:409
 #, fuzzy, kde-format
 msgctxt "@label"
 msgid "High Dynamic Range:"
 msgstr "Υψηλό δυναμικό εύρος:"
 
-#: ui/OutputPanel.qml:302
+#: ui/OutputPanel.qml:415
 #, fuzzy, kde-format
 #| msgid "Enabled"
 msgctxt "@option:check"
 msgid "Enable &HDR"
 msgstr "Ενεργοποίηση &HDR"
 
-#: ui/OutputPanel.qml:308
+#: ui/OutputPanel.qml:421
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -440,18 +463,18 @@ msgstr ""
 "Το HDR επιτρέπει στις συμβατές εφαρμογές να εμφανίζουν πιο φωτεινά και "
 "ζωντανά χρώματα."
 
-#: ui/OutputPanel.qml:316
+#: ui/OutputPanel.qml:429
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Calibrate HDR Brightness…"
 msgstr "Βαθμονόμηση φωτεινότητας HDR…"
 
-#: ui/OutputPanel.qml:329
+#: ui/OutputPanel.qml:442
 #, fuzzy, kde-format
 msgid "Opens a window to calibrate HDR brightness"
 msgstr "Ανοίγει παράθυρο για βαθμονόμηση της φωτεινότητας HDR"
 
-#: ui/OutputPanel.qml:334
+#: ui/OutputPanel.qml:447
 #, fuzzy, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "HDR calibration can only be started if all settings are applied."
@@ -459,25 +482,25 @@ msgstr ""
 "Η βαθμονόμηση HDR μπορεί να ξεκινήσει μόνο αν έχουν εφαρμοστεί όλες οι "
 "ρυθμίσεις."
 
-#: ui/OutputPanel.qml:339
+#: ui/OutputPanel.qml:452
 #, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "Color accuracy:"
 msgstr "Ακρίβεια χρωμάτων:"
 
-#: ui/OutputPanel.qml:347
+#: ui/OutputPanel.qml:460
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox tradeoff between efficiency and color accuracy"
 msgid "Prefer efficiency"
 msgstr "Προτίμηση αποδοτικότητας"
 
-#: ui/OutputPanel.qml:348
+#: ui/OutputPanel.qml:461
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox tradeoff between efficiency and color accuracy"
 msgid "Prefer color accuracy"
 msgstr "Προτίμηση ακρίβειας χρωμάτων"
 
-#: ui/OutputPanel.qml:360
+#: ui/OutputPanel.qml:473
 #, fuzzy, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -490,7 +513,7 @@ msgstr ""
 "χρωματική ανάλυση.<nl/><nl/>Αυτή η ρύθμιση μπορεί να επηρεάσει σημαντικά την "
 "απόδοση."
 
-#: ui/OutputPanel.qml:366
+#: ui/OutputPanel.qml:479
 #, fuzzy, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -502,31 +525,31 @@ msgstr ""
 "βελτιώνοντας την απόδοση εις βάρος της ακρίβειας χρωμάτων.<nl/><nl/>Η αλλαγή "
 "αυτής της ρύθμισης μπορεί να επηρεάσει σημαντικά την απόδοση."
 
-#: ui/OutputPanel.qml:373
+#: ui/OutputPanel.qml:486
 #, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "Limit color resolution to:"
 msgstr "Περιορισμός χρωματικής ανάλυσης σε:"
 
-#: ui/OutputPanel.qml:393
+#: ui/OutputPanel.qml:506
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox color resolution"
 msgid "Automatic  (%1 bits per color)"
 msgstr "Αυτόματο  (%1 bit ανά χρώμα)"
 
-#: ui/OutputPanel.qml:395 ui/OutputPanel.qml:408
+#: ui/OutputPanel.qml:508 ui/OutputPanel.qml:521
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox color resolution"
 msgid "%1 bits per color"
 msgstr "%1 bit ανά χρώμα"
 
-#: ui/OutputPanel.qml:406
+#: ui/OutputPanel.qml:519
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox color resolution"
 msgid "Automatic (%1 bits per color)"
 msgstr "Αυτόματο (%1 bit ανά χρώμα)"
 
-#: ui/OutputPanel.qml:419
+#: ui/OutputPanel.qml:532
 #, fuzzy, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -543,7 +566,7 @@ msgstr ""
 ">Λόγω περιορισμών του οδηγού γραφικών, η πραγματική ανάλυση που "
 "χρησιμοποιείται δεν μπορεί να είναι γνωστή."
 
-#: ui/OutputPanel.qml:423
+#: ui/OutputPanel.qml:536
 #, fuzzy, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -559,31 +582,31 @@ msgstr ""
 "γραφικών.<nl/><nl/>Λόγω περιορισμών του οδηγού γραφικών, η πραγματική "
 "ανάλυση που χρησιμοποιείται δεν μπορεί να είναι γνωστή."
 
-#: ui/OutputPanel.qml:432
+#: ui/OutputPanel.qml:545
 #, fuzzy, kde-format
 msgctxt "@label"
 msgid "sRGB color intensity:"
 msgstr "Ένταση χρωμάτων sRGB:"
 
-#: ui/OutputPanel.qml:469
+#: ui/OutputPanel.qml:582
 #, kde-format
 msgctxt "Color intensity factor expressed in percentage form"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/OutputPanel.qml:478
+#: ui/OutputPanel.qml:591
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Increases the intensity of sRGB content on the screen."
 msgstr "Αυξάνει την ένταση του περιεχομένου sRGB στην οθόνη."
 
-#: ui/OutputPanel.qml:483
+#: ui/OutputPanel.qml:598
 #, fuzzy, kde-format
 msgctxt "@label"
 msgid "Adaptive Backlight Modulation:"
 msgstr "Προσαρμοστική διαμόρφωση οπίσθιου φωτισμού:"
 
-#: ui/OutputPanel.qml:513
+#: ui/OutputPanel.qml:628
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -592,19 +615,19 @@ msgstr ""
 "Η προσαρμοστική διαμόρφωση οπίσθιου φωτισμού μειώνει την κατανάλωση "
 "ενέργειας εις βάρος της ακρίβειας χρωμάτων"
 
-#: ui/OutputPanel.qml:519
+#: ui/OutputPanel.qml:634
 #, fuzzy, kde-format
 msgctxt "@label"
 msgid "Brightness:"
 msgstr "Φωτεινότητα:"
 
-#: ui/OutputPanel.qml:525
+#: ui/OutputPanel.qml:640
 #, fuzzy, kde-format
 msgctxt "@option:check"
 msgid "Control hardware brightness with DDC/CI"
 msgstr "Έλεγχος φωτεινότητας υλικού μέσω DDC/CI"
 
-#: ui/OutputPanel.qml:531
+#: ui/OutputPanel.qml:646
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -616,7 +639,7 @@ msgstr ""
 "χρησιμοποιεί για να ρυθμίζει τη φωτεινότητα από την επιφάνεια εργασίας, σαν "
 "να χρησιμοποιούσατε τα κουμπιά και το μενού της ίδιας της οθόνης."
 
-#: ui/OutputPanel.qml:568
+#: ui/OutputPanel.qml:683
 #, fuzzy, kde-format
 #| msgctxt "Global scale factor expressed in percentage form"
 #| msgid "%1%"
@@ -624,12 +647,12 @@ msgctxt "Brightness expressed in percentage form"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/OutputPanel.qml:579
+#: ui/OutputPanel.qml:694
 #, fuzzy, kde-format
 msgid "Automatically adapt to environment"
 msgstr "Αυτόματη προσαρμογή στο περιβάλλον"
 
-#: ui/OutputPanel.qml:584
+#: ui/OutputPanel.qml:699
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -643,26 +666,26 @@ msgstr ""
 "ρυθμίσετε τη φωτεινότητα χειροκίνητα, οι αλλαγές σας θα απομνημονευτούν και "
 "θα λαμβάνονται υπόψη."
 
-#: ui/OutputPanel.qml:590
+#: ui/OutputPanel.qml:705
 #, fuzzy, kde-format
 msgctxt "@label"
 msgid "Sharpness:"
 msgstr "Οξύτητα:"
 
-#: ui/OutputPanel.qml:623
+#: ui/OutputPanel.qml:738
 #, fuzzy, kde-format
 msgctxt "@label"
 msgid "Extended Dynamic Range:"
 msgstr "Εκτεταμένο δυναμικό εύρος:"
 
-#: ui/OutputPanel.qml:629
+#: ui/OutputPanel.qml:744
 #, fuzzy, kde-format
 #| msgid "Enabled"
 msgctxt "@option:check"
 msgid "Enable EDR"
 msgstr "Ενεργοποιημένη"
 
-#: ui/OutputPanel.qml:635
+#: ui/OutputPanel.qml:750
 #, fuzzy, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -674,26 +697,28 @@ msgstr ""
 "δυναμικά τον οπίσθιο φωτισμό.<nl/><nl/>Αυξάνει την κατανάλωση μπαταρίας κατά "
 "την προβολή περιεχομένου HDR."
 
-#: ui/OutputPanel.qml:640
-#, kde-format
-msgid "Replica of:"
-msgstr "Αντίγραφο της:"
+#: ui/Panel.qml:67
+#, fuzzy, kde-format
+#| msgid "Global scale:"
+msgctxt "@title:group device-independent setting, currently only tearing"
+msgid "Global settings"
+msgstr "Καθολική κλίμακα:"
 
-#: ui/Panel.qml:74
+#: ui/Panel.qml:70
 #, fuzzy, kde-format
 #| msgid "Screen Scaling"
 msgctxt "@label"
 msgid "Screen tearing:"
 msgstr "Κλιμάκωση οθόνης"
 
-#: ui/Panel.qml:76
+#: ui/Panel.qml:72
 #, fuzzy, kde-format
 msgctxt ""
 "@option:check The thing being allowed in fullscreen windows is screen tearing"
 msgid "Allow in fullscreen windows"
 msgstr "Να επιτρέπεται σε παράθυρα πλήρους οθόνης"
 
-#: ui/Panel.qml:81
+#: ui/Panel.qml:77
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -767,9 +792,6 @@ msgstr "Με έλξη των οθονών γίνεται ανα-διευθέτη
 #~ msgstr ""
 #~ "Εφαρμόστηκε νέα καθολική κλίμακα. Οι αλλαγές θα εμφανιστούν μετά την "
 #~ "επανεκκίνηση."
-
-#~ msgid "Global scale:"
-#~ msgstr "Καθολική κλίμακα:"
 
 #~ msgid ""
 #~ "The global scale factor is limited to multiples of 6.25% to minimize "
