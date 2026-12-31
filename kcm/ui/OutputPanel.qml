@@ -42,20 +42,29 @@ Kirigami.Form {
         }
 
         Kirigami.FormEntry {
+            title: i18nc("@label for button or single radiobutton", "Screen priority:")
             visible: root.enabledOutputs.count >= 2
             contentItem: RowLayout {
+                OutputNumberBadge {
+                    number: element.priority
+                }
+                QQC2.Label {
+                    text: element.priority === 1
+                        ? i18nc("@label primary output", "Primary")
+                        : i18nc("@label not primary output", "Secondary")
+                }
                 QQC2.Button {
                     visible: root.enabledOutputs.count >= 3
-                    text: i18n("Change Screen Priorities…")
+                    text: i18nc("@action:button change screen priority", "Change…")
+                    Accessible.name: i18nc("@action:button change screen priority, accessible", "Change Screen Priority…")
                     icon.name: "document-edit"
                     onClicked: root.reorder();
                 }
 
-                QQC2.RadioButton {
-                    visible: root.enabledOutputs.count === 2
-                    text: i18n("Primary")
-                    checked: element.priority === 1
-                    onToggled: element.priority = 1
+                QQC2.Button {
+                    visible: root.enabledOutputs.count === 2 && element.priority !== 1
+                    text: i18nc("@action:button make this output the primary screen", "Make Primary")
+                    onClicked: element.priority = 1
                 }
             }
 
