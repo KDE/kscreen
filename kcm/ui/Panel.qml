@@ -69,6 +69,8 @@ ColumnLayout {
             Kirigami.FormEntry {
                 title: i18nc("@label", "Screen tearing:")
                 contentItem: QQC2.CheckBox {
+                    // Set the same limit as the device ComboBox
+                    Layout.maximumWidth: Math.min(Math.ceil(implicitWidth), Kirigami.Units.gridUnit * 14)
                     text: i18nc("@option:check The thing being allowed in fullscreen windows is screen tearing", "Allow in fullscreen windows")
                     checked: kcm.tearingAllowed
                     onToggled: kcm.tearingAllowed = checked

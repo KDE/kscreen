@@ -432,7 +432,7 @@ Kirigami.Form {
             contentItem: QQC2.CheckBox {
                 id: hdrCheckbox
                 // Set the same limit as the device ComboBox
-                Layout.maximumWidth: Kirigami.Units.gridUnit * 14
+                Layout.maximumWidth: Math.min(Math.ceil(implicitWidth), Kirigami.Units.gridUnit * 14)
                 text: i18nc("@option:check", "Enable &HDR")
                 checked: element.hdr
                 onToggled: element.hdr = checked
@@ -657,7 +657,7 @@ Due to graphics driver limitations, the actually used resolution cannot be known
             contentItem: QQC2.CheckBox {
                 id: ddcCiAllowedCheckbox
                 // Set the same limit as the device ComboBox
-                Layout.maximumWidth: Kirigami.Units.gridUnit * 14
+                Layout.maximumWidth: Math.min(Math.ceil(implicitWidth), Kirigami.Units.gridUnit * 14)
                 text: i18nc("@option:check", "Control hardware brightness with DDC/CI")
                 checked: element.ddcCiAllowed
                 onToggled: element.ddcCiAllowed = checked
@@ -711,7 +711,7 @@ Due to graphics driver limitations, the actually used resolution cannot be known
             visible: brightnessEntry.visible && (element.capabilities & KScreen.Output.Capability.AutomaticBrightness)
             contentItem: QQC2.CheckBox {
                 // Set the same limit as the device ComboBox
-                Layout.maximumWidth: Kirigami.Units.gridUnit * 14
+                Layout.maximumWidth: Math.min(Math.ceil(implicitWidth), Kirigami.Units.gridUnit * 14)
                 text: i18n("Automatically adapt to environment")
                 checked: element.automaticBrightness
                 onToggled: element.automaticBrightness = !element.automaticBrightness
@@ -761,7 +761,7 @@ Due to graphics driver limitations, the actually used resolution cannot be known
             contentItem: QQC2.CheckBox {
                 id: edrCheckbox
                 // Set the same limit as the device ComboBox
-                Layout.maximumWidth: Kirigami.Units.gridUnit * 14
+                Layout.maximumWidth: Math.min(Math.ceil(implicitWidth), Kirigami.Units.gridUnit * 14)
                 text: i18nc("@option:check", "Enable EDR")
                 checked: element.edrPolicy == KScreen.Output.EdrPolicy.Always
                 onToggled: element.edrPolicy = (checked ? KScreen.Output.EdrPolicy.Always : KScreen.Output.EdrPolicy.Never)
