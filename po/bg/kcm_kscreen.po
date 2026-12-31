@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 14:36+0000\n"
-"PO-Revision-Date: 2026-05-28 13:54+0200\n"
+"PO-Revision-Date: 2026-12-30 18:36+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kcm.cpp:176 kcm.cpp:198
 #, kde-format
@@ -249,7 +249,7 @@ msgstr "Реплики"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "Multi-display options"
-msgstr ""
+msgstr "Настройки за множество екрани"
 
 #: ui/OutputPanel.qml:34
 #, kde-format
@@ -290,7 +290,7 @@ msgstr "Реплика на:"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "General display settings"
-msgstr ""
+msgstr "Общи настройки на екрана"
 
 #: ui/OutputPanel.qml:106
 #, kde-format
@@ -404,7 +404,7 @@ msgstr "Винаги"
 #, kde-format
 msgctxt "@title:group"
 msgid "Color and brightness"
-msgstr ""
+msgstr "Цветове и яркост"
 
 #: ui/OutputPanel.qml:341
 #, kde-format
@@ -692,7 +692,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group device-independent setting, currently only tearing"
 msgid "Global settings"
-msgstr ""
+msgstr "Глобални настройки"
 
 #: ui/Panel.qml:70
 #, kde-format

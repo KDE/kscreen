@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 14:36+0000\n"
-"PO-Revision-Date: 2026-05-08 06:24+0200\n"
+"PO-Revision-Date: 2026-12-30 10:16+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcm.cpp:176 kcm.cpp:198
 #, kde-format
@@ -256,7 +256,7 @@ msgstr "Replike"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "Multi-display options"
-msgstr ""
+msgstr "Možnosti za več zaslonov"
 
 #: ui/OutputPanel.qml:34
 #, kde-format
@@ -297,7 +297,7 @@ msgstr "Replika od:"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "General display settings"
-msgstr ""
+msgstr "Splošne nastavitve zaslona"
 
 #: ui/OutputPanel.qml:106
 #, kde-format
@@ -410,7 +410,7 @@ msgstr "Vedno"
 #, kde-format
 msgctxt "@title:group"
 msgid "Color and brightness"
-msgstr ""
+msgstr "Barva in svetlost"
 
 #: ui/OutputPanel.qml:341
 #, kde-format
@@ -687,11 +687,10 @@ msgstr ""
 "ogledom vsebine HDR."
 
 #: ui/Panel.qml:67
-#, fuzzy, kde-format
-#| msgid "Global scale:"
+#, kde-format
 msgctxt "@title:group device-independent setting, currently only tearing"
 msgid "Global settings"
-msgstr "Globalno merilo:"
+msgstr "Globalne nastavitve"
 
 #: ui/Panel.qml:70
 #, kde-format

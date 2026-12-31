@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 14:36+0000\n"
-"PO-Revision-Date: 2026-05-08 05:18+0200\n"
+"PO-Revision-Date: 2026-12-30 07:18+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcm.cpp:176 kcm.cpp:198
 #, kde-format
@@ -247,7 +247,7 @@ msgstr "რეპლიკები"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "Multi-display options"
-msgstr ""
+msgstr "მრავალეკრანიანობის მორგება"
 
 #: ui/OutputPanel.qml:34
 #, kde-format
@@ -288,7 +288,7 @@ msgstr "რისი რეპლიკა:"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "General display settings"
-msgstr ""
+msgstr "ეკრანის ზოგადი პარამეტრები"
 
 #: ui/OutputPanel.qml:106
 #, kde-format
@@ -403,7 +403,7 @@ msgstr "ყოველთვის"
 #, kde-format
 msgctxt "@title:group"
 msgid "Color and brightness"
-msgstr ""
+msgstr "ფერი და სიკაშკაშე"
 
 #: ui/OutputPanel.qml:341
 #, kde-format
@@ -684,11 +684,10 @@ msgstr ""
 "HDR შემცველობის დათვალიერებისას."
 
 #: ui/Panel.qml:67
-#, fuzzy, kde-format
-#| msgid "Global scale:"
+#, kde-format
 msgctxt "@title:group device-independent setting, currently only tearing"
 msgid "Global settings"
-msgstr "გლობალურის მასშტაბი:"
+msgstr "გლობალური პარამეტრები"
 
 #: ui/Panel.qml:70
 #, kde-format

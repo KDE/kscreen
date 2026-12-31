@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcm_kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 14:36+0000\n"
-"PO-Revision-Date: 2026-05-08 16:13+0100\n"
+"PO-Revision-Date: 2026-12-31 00:43+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kcm.cpp:176 kcm.cpp:198
 #, kde-format
@@ -253,7 +253,7 @@ msgstr "Réplicas"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "Multi-display options"
-msgstr ""
+msgstr "Opciones multipantalla"
 
 #: ui/OutputPanel.qml:34
 #, kde-format
@@ -295,7 +295,7 @@ msgstr "Réplica de:"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "General display settings"
-msgstr ""
+msgstr "Preferencias generales de la pantalla"
 
 #: ui/OutputPanel.qml:106
 #, kde-format
@@ -409,7 +409,7 @@ msgstr "Siempre"
 #, kde-format
 msgctxt "@title:group"
 msgid "Color and brightness"
-msgstr ""
+msgstr "Color y brillo"
 
 #: ui/OutputPanel.qml:341
 #, kde-format
@@ -693,11 +693,10 @@ msgstr ""
 "batería cuando se visualiza contenido HDR."
 
 #: ui/Panel.qml:67
-#, fuzzy, kde-format
-#| msgid "Global scale:"
+#, kde-format
 msgctxt "@title:group device-independent setting, currently only tearing"
 msgid "Global settings"
-msgstr "Escala global:"
+msgstr "Preferencias globales"
 
 #: ui/Panel.qml:70
 #, kde-format
@@ -746,44 +745,3 @@ msgstr "Sin rotación"
 #, kde-format
 msgid "Drag screens to re-arrange them"
 msgstr "Arrastre las pantallas para modificar su distribución"
-
-#~ msgid "Legacy applications (X11):"
-#~ msgstr "Aplicaciones heredadas (X11):"
-
-#~ msgctxt "The apps themselves should scale to fit the displays"
-#~ msgid "Apply scaling themselves"
-#~ msgstr "Aplicar el escalado por sí mismas"
-
-#~ msgid ""
-#~ "Legacy applications that support scaling will use it and look crisp, "
-#~ "however those that don’t will not be scaled at all."
-#~ msgstr ""
-#~ "Las aplicaciones heredadas que permitan escalado lo usarán para aparecer "
-#~ "nítidas, aunque las que no lo permitan se mostrarán sin escalar."
-
-#~ msgctxt "The system will perform the x11 apps scaling"
-#~ msgid "Scaled by the system"
-#~ msgstr "Escaladas por el sistema"
-
-#~ msgid ""
-#~ "All legacy applications will be scaled by the system to the correct size, "
-#~ "however they will always look slightly blurry."
-#~ msgstr ""
-#~ "El sistema escalará todas las aplicaciones heredadas para que tengan el "
-#~ "tamaño correcto, aunque tendrán un aspecto algo borroso."
-
-#~ msgid ""
-#~ "Global scale changes will come into effect after the system is restarted."
-#~ msgstr ""
-#~ "Los cambios del escalado global tendrán efecto tras reiniciar el sistema."
-
-#~ msgid "Restart"
-#~ msgstr "Reiniciar"
-
-#~ msgid ""
-#~ "The global scale factor is limited to multiples of 6.25% to minimize "
-#~ "visual glitches in applications using the X11 windowing system."
-#~ msgstr ""
-#~ "Es factor de escalado global está limitado a múltiplos de 6,25 % para "
-#~ "minimizar defectos de visualización en las aplicaciones que usan el "
-#~ "sistema de ventanas X11."

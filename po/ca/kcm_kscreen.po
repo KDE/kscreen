@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 14:36+0000\n"
-"PO-Revision-Date: 2026-11-20 18:46+0100\n"
+"PO-Revision-Date: 2026-12-30 17:43+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -252,7 +252,7 @@ msgstr "Rèpliques"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "Multi-display options"
-msgstr ""
+msgstr "Opcions multipantalla"
 
 #: ui/OutputPanel.qml:34
 #, kde-format
@@ -293,7 +293,7 @@ msgstr "Rèplica de:"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "General display settings"
-msgstr ""
+msgstr "Configuració general de visualització"
 
 #: ui/OutputPanel.qml:106
 #, kde-format
@@ -408,7 +408,7 @@ msgstr "Sempre"
 #, kde-format
 msgctxt "@title:group"
 msgid "Color and brightness"
-msgstr ""
+msgstr "Color i lluminositat"
 
 #: ui/OutputPanel.qml:341
 #, kde-format
@@ -691,11 +691,10 @@ msgstr ""
 "la bateria mentre es visualitza el contingut HDR."
 
 #: ui/Panel.qml:67
-#, fuzzy, kde-format
-#| msgid "Global scale:"
+#, kde-format
 msgctxt "@title:group device-independent setting, currently only tearing"
 msgid "Global settings"
-msgstr "Escala global:"
+msgstr "Configuració global"
 
 #: ui/Panel.qml:70
 #, kde-format

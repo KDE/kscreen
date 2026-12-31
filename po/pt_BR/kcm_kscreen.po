@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 14:36+0000\n"
-"PO-Revision-Date: 2026-07-14 08:31-0300\n"
+"PO-Revision-Date: 2026-12-30 03:27-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kcm.cpp:176 kcm.cpp:198
 #, kde-format
@@ -255,7 +255,7 @@ msgstr "Réplicas"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "Multi-display options"
-msgstr ""
+msgstr "Opções de múltiplos monitores"
 
 #: ui/OutputPanel.qml:34
 #, kde-format
@@ -296,7 +296,7 @@ msgstr "Réplica de:"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "General display settings"
-msgstr ""
+msgstr "Configurações gerais da tela"
 
 #: ui/OutputPanel.qml:106
 #, kde-format
@@ -409,7 +409,7 @@ msgstr "Sempre"
 #, kde-format
 msgctxt "@title:group"
 msgid "Color and brightness"
-msgstr ""
+msgstr "Cor e brilho"
 
 #: ui/OutputPanel.qml:341
 #, kde-format
@@ -690,11 +690,10 @@ msgstr ""
 "de bateria durante a visualização de conteúdo HDR."
 
 #: ui/Panel.qml:67
-#, fuzzy, kde-format
-#| msgid "Global scale:"
+#, kde-format
 msgctxt "@title:group device-independent setting, currently only tearing"
 msgid "Global settings"
-msgstr "Escala global:"
+msgstr "Configurações globais"
 
 #: ui/Panel.qml:70
 #, kde-format
