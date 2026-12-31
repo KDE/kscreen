@@ -337,6 +337,18 @@ Kirigami.Form {
 
     Kirigami.FormGroup {
         title: i18nc("@title:group", "Color and brightness")
+        visible: root.hdrAvailable
+            || (element.capabilities & KScreen.Output.Capability.RgbRange)
+            || (element.capabilities & KScreen.Output.Capability.IccProfile)
+            || (element.capabilities & KScreen.Output.Capability.BuiltInColorProfile)
+            || (element.capabilities & KScreen.Output.Capability.DdcCi)
+            || (element.capabilities & KScreen.Output.Capability.BrightnessControl)
+            || (element.capabilities & KScreen.Output.Capability.ExtendedDynamicRange)
+            || ((element.capabilities & KScreen.Output.Capability.MaxBitsPerColor)
+                && element.minSupportedMaxBitsPerColor != element.maxSupportedMaxBitsPerColor)
+            || ((element.capabilities & KScreen.Output.Capability.AbmLevel)
+                && element.colorPowerPreference == KScreen.Output.ColorPowerTradeoff.PreferEfficiency)
+
         Kirigami.FormEntry {
             title: i18n("RGB range:")
             visible: element.capabilities & KScreen.Output.Capability.RgbRange
