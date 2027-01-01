@@ -9,16 +9,16 @@ msgstr ""
 "Project-Id-Version: kcm_displayconfiguration\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 14:36+0000\n"
-"PO-Revision-Date: 2026-05-09 07:17+0300\n"
+"PO-Revision-Date: 2026-12-31 08:51+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kcm.cpp:176 kcm.cpp:198
 #, kde-format
@@ -250,7 +250,7 @@ msgstr "עותקים"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "Multi-display options"
-msgstr ""
+msgstr "אפשרויות ריבוי תצוגה"
 
 #: ui/OutputPanel.qml:34
 #, kde-format
@@ -290,7 +290,7 @@ msgstr "עותק של:"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "General display settings"
-msgstr ""
+msgstr "הגדרות תצוגה כלליות"
 
 #: ui/OutputPanel.qml:106
 #, kde-format
@@ -400,7 +400,7 @@ msgstr "תמיד"
 #, kde-format
 msgctxt "@title:group"
 msgid "Color and brightness"
-msgstr ""
+msgstr "צבע ובהירות"
 
 #: ui/OutputPanel.qml:341
 #, kde-format
@@ -669,11 +669,10 @@ msgstr ""
 "<nl/><nl/>נא לשים לב שהמנגנון הזה מגביר את השימוש בסוללה בעת צפייה בתוכן HDR."
 
 #: ui/Panel.qml:67
-#, fuzzy, kde-format
-#| msgid "Global scale:"
+#, kde-format
 msgctxt "@title:group device-independent setting, currently only tearing"
 msgid "Global settings"
-msgstr "קנה מידה מקיף:"
+msgstr "הגדרות מקיפות"
 
 #: ui/Panel.qml:70
 #, kde-format
