@@ -28,3 +28,4 @@ Options:
  json-validate-ignore: ['tests/kded/serializerdata/corruptConfig.json']
  run-qmllint: true
  enable-lsan: true
+ enable-ubsan: true
