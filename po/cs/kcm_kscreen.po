@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 14:36+0000\n"
-"PO-Revision-Date: 2026-08-02 11:17+0200\n"
+"PO-Revision-Date: 2026-12-30 10:43+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -255,7 +255,7 @@ msgstr "Kopie"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "Multi-display options"
-msgstr ""
+msgstr "Možnosti zobrazení na více displejích"
 
 #: ui/OutputPanel.qml:34
 #, kde-format
@@ -297,7 +297,7 @@ msgstr "Kopie:"
 #, kde-format
 msgctxt "@title:group contains resolution, refresh rate and similar"
 msgid "General display settings"
-msgstr ""
+msgstr "Obecná nastavení displeje"
 
 #: ui/OutputPanel.qml:106
 #, kde-format
@@ -410,7 +410,7 @@ msgstr "Vždy"
 #, kde-format
 msgctxt "@title:group"
 msgid "Color and brightness"
-msgstr ""
+msgstr "Barva a jas"
 
 #: ui/OutputPanel.qml:341
 #, kde-format
@@ -688,11 +688,10 @@ msgstr ""
 "sledování obsahu HDR dochází k vyšší spotřebě baterie."
 
 #: ui/Panel.qml:67
-#, fuzzy, kde-format
-#| msgid "Global scale:"
+#, kde-format
 msgctxt "@title:group device-independent setting, currently only tearing"
 msgid "Global settings"
-msgstr "Globální měřítko:"
+msgstr "Globální nastavení"
 
 #: ui/Panel.qml:70
 #, kde-format
